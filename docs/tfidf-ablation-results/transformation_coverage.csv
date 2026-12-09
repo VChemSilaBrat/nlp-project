@@ -1,0 +1,9 @@
+transformation,changed_count,changed_fraction
+Original,0,0.0
+No Markdown,18,0.006669136717302705
+No punctuation,2699,1.0
+No em dash,1052,0.3897739903668025
+Normalized apostrophes,567,0.2100778065950352
+Lowercase,2699,1.0
+No stopwords,2699,1.0
+Combined normalization,2699,1.0
