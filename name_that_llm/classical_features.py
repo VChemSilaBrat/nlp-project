@@ -39,7 +39,6 @@ def extract_features(text):
         'hapax_ratio': sum(v == 1 for v in counts.values()) / n_words,
 
         # Formatting
-        'newline_ratio': text.count('\n') / n_chars,
         'uppercase_ratio': sum(c.isupper() for c in text) / n_chars,
         'digit_ratio': sum(c.isdigit() for c in text) / n_chars,
     }
@@ -47,7 +46,7 @@ def extract_features(text):
     # Punctuation
     for char in [',', '.', ':', ';', '!', '?', '—', '–',
                  '-', "'", '"', '’', '“', '”', '(', ')',
-                 '*', '#', '/']:
+                 '*', '/']:
 
         features[f'punct_{char}'] = text.count(char) / n_chars
 
@@ -56,7 +55,7 @@ def extract_features(text):
         'however', 'ultimately', 'furthermore',
         'moreover', 'therefore', 'additionally',
         'also', 'while', 'because', 'rather',
-        'particularly', 'especially', 'indeed',
+        'particularly', 'especially',
         'finally', 'thus', 'yet', 'not',
         'but', 'and', 'which', 'that',
         'the', 'a', 'an', 'of', 'to',

@@ -12,7 +12,7 @@ Exploratory results from the initial prompt-grouped five-fold split (not the com
 | Stylometry + CatBoost | 0.3030 |
 | Probability ensemble | 0.358568 |
 
-Kaggle Baseline 1.0: public score **0.366**, with combined TF-IDF (C=5) and 62 stylometric features + CatBoost, weights 0.7/0.3, both fitted on the full competition training set. The earlier exploratory split and parameter search used the full labelled dataset; team-protocol scores must be reported separately and are not wholly independent of the exploratory work.
+Kaggle Baseline 1.0: public score **0.366**, with combined TF-IDF (C=5) and a stylometric CatBoost, weights 0.7/0.3, both fitted on the full competition training set. The earlier exploratory split and parameter search used the full labelled dataset; team-protocol scores must be reported separately and are not wholly independent of the exploratory work.
 
 ## Team evaluation
 
@@ -24,7 +24,7 @@ python -m name_that_llm.classical_baselines --data data/train.csv --output outpu
 python -m name_that_llm.classical_baselines --data data/train.csv --output outputs/classical
 ```
 
-Use `--sparse-only` to run only the sparse models. The frozen protocol is not regenerated. For each outer fold, the fixed baselines use the outer-training portion (`train_full`). The combined tuned model selects C on the inner validation set, then refits on outer training. Ensemble weights are selected using inner validation predictions and applied to refitted outer models; they are not fixed at 0.7/0.3. The length-only control uses CatBoost on character and word counts. The style model uses the original 62 features. Scores, predictions and per-fold choices are saved under the requested output directory. The team's evaluator computes pooled balanced accuracy, macro-F1 and group-bootstrap intervals. Output folders are intentionally excluded from Git; share predictions separately and commit summary results/documentation only after execution.
+Use `--sparse-only` to run only the sparse models. The frozen protocol is not regenerated. For each outer fold, the fixed baselines use the outer-training portion (`train_full`). The combined tuned model selects C on the inner validation set, then refits on outer training. Ensemble weights are selected using inner validation predictions and applied to refitted outer models; they are not fixed at 0.7/0.3. The length-only control uses CatBoost on character and word counts. The style model uses 59 handcrafted features. The team-protocol out-of-fold predictions are unchanged with this feature set. Scores, predictions and per-fold choices are saved under the requested output directory. The team's evaluator computes pooled balanced accuracy, macro-F1 and group-bootstrap intervals. Output folders are intentionally excluded from Git; share predictions separately and commit summary results/documentation only after execution.
 
 ## Team results
 
