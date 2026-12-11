@@ -1,0 +1,16 @@
+{
+  "model_name": "FacebookAI/roberta-base",
+  "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "use_safetensors": true,
+  "max_length": 512,
+  "epochs": 20,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "train_batch_size": 8,
+  "eval_batch_size": 16,
+  "gradient_accumulation_steps": 2,
+  "seed": 42,
+  "device": "cuda",
+  "precision": "bf16"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "category": "within_provider_confusion_all_wrong",
+    "id": "005a19083eae",
+    "prompt_id": "p120",
+    "y_true": "gemini-3.6-flash",
+    "true_provider": "Google",
+    "pred_calibrated_encoder": "gemini-3.7-flash",
+    "pred_tfidf_tuned": "gemini-3.6-flash",
+    "pred_style_vova": "gemini-3.1-pro-preview",
+    "text_snippet": "In the final twilight of time, the last embers of ancient suns falter into silent rust, leaving behind a boundless sea of absolute frost. Galaxies have unspooled into phantom dust, their brilliant fires forgotten beneath the vast, indifferent hush of eternal equilibrium. No starlight pierces the infinite void, nor does a single atom stir to whisper of the vi...",
+    "key_cues": {
+      "n_words": 77,
+      "em_dash_rate": 0.0,
+      "curly_apos_share": 0.0,
+      "colon_rate": 0.0,
+      "semicolon_rate": 0.0
+    }
+  },
+  {
+    "category": "within_provider_confusion_all_wrong",
+    "id": "00d3e8c92596",
+    "prompt_id": "p097",
+    "y_true": "glm-5.3-flash",
+    "true_provider": "GLM",
+    "pred_calibrated_encoder": "glm-5.3",
+    "pred_tfidf_tuned": "glm-5.3",
+    "pred_style_vova": "glm-5.3",
+    "text_snippet": "Deep inside each ear, three tiny loops of bone cradle a whisper of fluid, and every time you turn your head, that liquid sways like a tide. Nothing announces it—no sound, no shimmer—yet these microscopic canals read every tilt and spin, telling your eyes how to hold the horizon steady. Step off a curb, lean for a high shelf, dance in a dim kitchen: you stay ...",
+    "key_cues": {
+      "n_words": 99,
+      "em_dash_rate": 0.0037,
+      "curly_apos_share": 0.0,
+      "colon_rate": 0.00185,
+      "semicolon_rate": 0.0
+    }
+  },
+  {
+    "category": "cross_provider_confusion",
+    "id": "0018b3765972",
+    "prompt_id": "p081",
+    "y_true": "qwen3.8-max",
+    "true_provider": "Qwen",
+    "pred_calibrated_encoder": "gpt-5.6-terra",
+    "pred_tfidf_tuned": "kimi-k3",
+    "pred_style_vova": "gpt-5.5",
+    "text_snippet": "When a language dies, a particular astronomy dims: not only names for stars, but whole grammars of attention that taught speakers how to read the night. Some tongues map the sky by kinship, binding the Milky Way to ancestors, rivers, or the migration paths of birds; others encode lunar phases as verbs, so time is not a line but a recurring breath. A word can...",
+    "key_cues": {
+      "n_words": 193,
+      "em_dash_rate": 0.0,
+      "curly_apos_share": 1.0,
+      "colon_rate": 0.00087,
+      "semicolon_rate": 0.00175
+    }
+  },
+  {
+    "category": "cross_provider_confusion",
+    "id": "016063f5ba29",
+    "prompt_id": "p019",
+    "y_true": "glm-5.3-flash",
+    "true_provider": "GLM",
+    "pred_calibrated_encoder": "claude-opus-4-6",
+    "pred_tfidf_tuned": "claude-opus-4-6",
+    "pred_style_vova": "claude-sonnet-5",
+    "text_snippet": "Déjà vu likely arises when the brain's memory systems briefly misfire during conscious experience. The hippocampus and surrounding medial temporal lobes, which encode familiarity, may register a novel scene as already-seen—possibly from a split-second delay between the fast, unconscious perceptual pathway and slower conscious processing. Essentially, your ne...",
+    "key_cues": {
+      "n_words": 83,
+      "em_dash_rate": 0.00169,
+      "curly_apos_share": 0.0,
+      "colon_rate": 0.00169,
+      "semicolon_rate": 0.0
+    }
+  },
+  {
+    "category": "style_correct_encoder_wrong",
+    "id": "014fcc7128fb",
+    "prompt_id": "p106",
+    "y_true": "gpt-5.6-terra",
+    "true_provider": "OpenAI",
+    "pred_calibrated_encoder": "gpt-5.6-luna",
+    "pred_tfidf_tuned": "gpt-5.6-terra",
+    "pred_style_vova": "gpt-5.6-terra",
+    "text_snippet": "Each time an adult wrestles with a new idea, practices a skill, or revisits a memory with fresh understanding, the brain responds physically: synapses strengthen, weaken, branch, and reorganize. This living architecture is not fixed by age; it remains a workshop of possibility. Patient effort, curiosity, and repetition can turn unfamiliar paths into reliable...",
+    "key_cues": {
+      "n_words": 68,
+      "em_dash_rate": 0.00227,
+      "curly_apos_share": 0.0,
+      "colon_rate": 0.00227,
+      "semicolon_rate": 0.00227
+    }
+  },
+  {
+    "category": "style_correct_encoder_wrong",
+    "id": "016f17711735",
+    "prompt_id": "p062",
+    "y_true": "qwen3.8-max",
+    "true_provider": "Qwen",
+    "pred_calibrated_encoder": "gpt-5.6-sol",
+    "pred_tfidf_tuned": "kimi-k3",
+    "pred_style_vova": "qwen3.8-max",
+    "text_snippet": "Lanterns smoked above the courtyard, where camel breath mingled with saffron, cardamom, and hot dust. A Sogdian trader bargained in whispers, a Buddhist monk traced impermanence in tea steam, and a Persian scholar laughed over stars. Night settled on the oasis, fragrant with dates, ink, and weary stories.",
+    "key_cues": {
+      "n_words": 48,
+      "em_dash_rate": 0.0,
+      "curly_apos_share": 0.0,
+      "colon_rate": 0.0,
+      "semicolon_rate": 0.0
+    }
+  },
+  {
+    "category": "encoder_correct_classical_wrong",
+    "id": "018b5e011a51",
+    "prompt_id": "p108",
+    "y_true": "claude-opus-4-6",
+    "true_provider": "Anthropic",
+    "pred_calibrated_encoder": "claude-opus-4-6",
+    "pred_tfidf_tuned": "gemini-3.8-flash",
+    "pred_style_vova": "gemini-3.6-flash",
+    "text_snippet": "When caterpillar mandibles shred a leaf's green flesh, the wounded plant exhales a sharp, herbaceous plume of methyl jasmonate into the humid air, an invisible scream drifting downwind, where neighboring plants inhale the bitter signal and quietly begin arming their own leaves with fresh, astringent toxins against the coming siege.",
+    "key_cues": {
+      "n_words": 51,
+      "em_dash_rate": 0.0,
+      "curly_apos_share": 0.0,
+      "colon_rate": 0.0,
+      "semicolon_rate": 0.0
+    }
+  },
+  {
+    "category": "encoder_correct_classical_wrong",
+    "id": "01f1666746f7",
+    "prompt_id": "p046",
+    "y_true": "claude-sonnet-5",
+    "true_provider": "Anthropic",
+    "pred_calibrated_encoder": "claude-sonnet-5",
+    "pred_tfidf_tuned": "glm-5.3-flash",
+    "pred_style_vova": "glm-5.3-flash",
+    "text_snippet": "In 1799, a French soldier's spade struck a slab of black basalt near Rosetta, unknowingly unlocking a silence four thousand years deep. The stone bore one decree in three scripts—Greek, Demotic, and mysterious hieroglyphs—offering scholars a key they scarcely knew how to turn. For two decades, brilliant minds wrestled with its riddles, mistaking sacred symbo...",
+    "key_cues": {
+      "n_words": 172,
+      "em_dash_rate": 0.0036,
+      "curly_apos_share": 0.0,
+      "colon_rate": 0.0009,
+      "semicolon_rate": 0.0
+    }
+  }
+]

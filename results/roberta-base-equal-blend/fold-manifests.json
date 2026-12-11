@@ -1,0 +1,257 @@
+{
+  "0": {
+    "version": 1,
+    "protocol_id": "27814285d5038e03",
+    "data_fingerprint": "1f250cfc910d338657232fae1f1ac1b70a090be1d1a393883146110c11ba47ad",
+    "labels": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "kimi-k3",
+      "qwen3.8-max"
+    ],
+    "code_hash": "dc21b47e34d7f26f",
+    "software": {
+      "torch": "2.10.0+cu130",
+      "transformers": "5.13.1",
+      "accelerate": "1.14.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "1.24.0",
+      "safetensors": "0.8.0",
+      "sentencepiece": "0.2.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1"
+    },
+    "training_strategy": "fixed_equal_blend_of_fold_matched_inner_and_refit_models",
+    "component_run_ids": [
+      "76121bacf3680427",
+      "8722e47eaad303b6"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "evaluation_script_sha256": "e010fdbc8a05b185722b4553f0108d0dbeba16147a7a7262ffeb62d63aaecea4",
+    "run_id": "c4331928fcba0e0d",
+    "fold": 0,
+    "status": "complete"
+  },
+  "1": {
+    "version": 1,
+    "protocol_id": "27814285d5038e03",
+    "data_fingerprint": "1f250cfc910d338657232fae1f1ac1b70a090be1d1a393883146110c11ba47ad",
+    "labels": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "kimi-k3",
+      "qwen3.8-max"
+    ],
+    "code_hash": "dc21b47e34d7f26f",
+    "software": {
+      "torch": "2.10.0+cu130",
+      "transformers": "5.13.1",
+      "accelerate": "1.14.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "1.24.0",
+      "safetensors": "0.8.0",
+      "sentencepiece": "0.2.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1"
+    },
+    "training_strategy": "fixed_equal_blend_of_fold_matched_inner_and_refit_models",
+    "component_run_ids": [
+      "76121bacf3680427",
+      "8722e47eaad303b6"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "evaluation_script_sha256": "e010fdbc8a05b185722b4553f0108d0dbeba16147a7a7262ffeb62d63aaecea4",
+    "run_id": "c4331928fcba0e0d",
+    "fold": 1,
+    "status": "complete"
+  },
+  "2": {
+    "version": 1,
+    "protocol_id": "27814285d5038e03",
+    "data_fingerprint": "1f250cfc910d338657232fae1f1ac1b70a090be1d1a393883146110c11ba47ad",
+    "labels": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "kimi-k3",
+      "qwen3.8-max"
+    ],
+    "code_hash": "dc21b47e34d7f26f",
+    "software": {
+      "torch": "2.10.0+cu130",
+      "transformers": "5.13.1",
+      "accelerate": "1.14.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "1.24.0",
+      "safetensors": "0.8.0",
+      "sentencepiece": "0.2.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1"
+    },
+    "training_strategy": "fixed_equal_blend_of_fold_matched_inner_and_refit_models",
+    "component_run_ids": [
+      "76121bacf3680427",
+      "8722e47eaad303b6"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "evaluation_script_sha256": "e010fdbc8a05b185722b4553f0108d0dbeba16147a7a7262ffeb62d63aaecea4",
+    "run_id": "c4331928fcba0e0d",
+    "fold": 2,
+    "status": "complete"
+  },
+  "3": {
+    "version": 1,
+    "protocol_id": "27814285d5038e03",
+    "data_fingerprint": "1f250cfc910d338657232fae1f1ac1b70a090be1d1a393883146110c11ba47ad",
+    "labels": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "kimi-k3",
+      "qwen3.8-max"
+    ],
+    "code_hash": "dc21b47e34d7f26f",
+    "software": {
+      "torch": "2.10.0+cu130",
+      "transformers": "5.13.1",
+      "accelerate": "1.14.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "1.24.0",
+      "safetensors": "0.8.0",
+      "sentencepiece": "0.2.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1"
+    },
+    "training_strategy": "fixed_equal_blend_of_fold_matched_inner_and_refit_models",
+    "component_run_ids": [
+      "76121bacf3680427",
+      "8722e47eaad303b6"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "evaluation_script_sha256": "e010fdbc8a05b185722b4553f0108d0dbeba16147a7a7262ffeb62d63aaecea4",
+    "run_id": "c4331928fcba0e0d",
+    "fold": 3,
+    "status": "complete"
+  },
+  "4": {
+    "version": 1,
+    "protocol_id": "27814285d5038e03",
+    "data_fingerprint": "1f250cfc910d338657232fae1f1ac1b70a090be1d1a393883146110c11ba47ad",
+    "labels": [
+      "claude-fable-5",
+      "claude-opus-4-6",
+      "claude-opus-4-8",
+      "claude-opus-5",
+      "claude-sonnet-5",
+      "gemini-3.1-pro-preview",
+      "gemini-3.6-flash",
+      "gemini-3.7-flash",
+      "gemini-3.8-flash",
+      "glm-5.3",
+      "glm-5.3-flash",
+      "gpt-5.5",
+      "gpt-5.6-luna",
+      "gpt-5.6-sol",
+      "gpt-5.6-terra",
+      "gpt-6-astra",
+      "kimi-k3",
+      "qwen3.8-max"
+    ],
+    "code_hash": "dc21b47e34d7f26f",
+    "software": {
+      "torch": "2.10.0+cu130",
+      "transformers": "5.13.1",
+      "accelerate": "1.14.0",
+      "tokenizers": "0.22.2",
+      "huggingface-hub": "1.24.0",
+      "safetensors": "0.8.0",
+      "sentencepiece": "0.2.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scikit-learn": "1.9.1"
+    },
+    "training_strategy": "fixed_equal_blend_of_fold_matched_inner_and_refit_models",
+    "component_run_ids": [
+      "76121bacf3680427",
+      "8722e47eaad303b6"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "evaluation_script_sha256": "e010fdbc8a05b185722b4553f0108d0dbeba16147a7a7262ffeb62d63aaecea4",
+    "run_id": "c4331928fcba0e0d",
+    "fold": 4,
+    "status": "complete"
+  }
+}

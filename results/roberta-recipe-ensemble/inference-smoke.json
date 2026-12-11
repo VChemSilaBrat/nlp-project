@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "offline": true,
+  "input": "competition public test.csv example",
+  "rows": 3,
+  "checkpoints": 10,
+  "columns": [
+    "id",
+    "model"
+  ],
+  "ids_preserved": true,
+  "labels_valid": true,
+  "component_run_ids": [
+    "8722e47eaad303b6",
+    "a6c20f247d695406"
+  ],
+  "competition_submission_uploaded": false
+}

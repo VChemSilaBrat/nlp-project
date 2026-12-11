@@ -1,0 +1,217 @@
+[
+  {
+    "fold": 0,
+    "run_id": "a6c20f247d695406",
+    "status": "passed",
+    "rows": 540,
+    "max_probability_difference": 0.0,
+    "argmax_agreement": 1.0,
+    "metrics_match": true,
+    "partition_ids_match": true,
+    "offline": true,
+    "model_manifest": [
+      {
+        "file": "config.json",
+        "bytes": 1696,
+        "sha256": "e2a9c56ad81cc8f082e74e5b0745e94b0f5ea1c382d1f2ece1396c39e3b71e26"
+      },
+      {
+        "file": "encoder.json",
+        "bytes": 2469,
+        "sha256": "28fc206fedf654b999a0136884dda8b428acdceaebb156a1e36a6bcdd4753eaa"
+      },
+      {
+        "file": "model.safetensors",
+        "bytes": 498662040,
+        "sha256": "8d81f23ea20b632673b6884fa36ddd32502d679533ab28ecfc61625a3ed57443"
+      },
+      {
+        "file": "tokenizer.json",
+        "bytes": 3558740,
+        "sha256": "fdebe197cabe6cd156c7b8f3daa09b9b43388143f857bc64561e98375f8c5267"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 387,
+        "sha256": "f533a1dcffed498a037a5f8d0ae4dcbd08e202887edf57edaf213d90154007e0"
+      },
+      {
+        "file": "training_args.bin",
+        "bytes": 5201,
+        "sha256": "dbad1a70c57b3e5ce9ebc91b0afb90adba1de5fc919915b6a20555590ba0166b"
+      }
+    ]
+  },
+  {
+    "fold": 1,
+    "run_id": "a6c20f247d695406",
+    "status": "passed",
+    "rows": 540,
+    "max_probability_difference": 0.0,
+    "argmax_agreement": 1.0,
+    "metrics_match": true,
+    "partition_ids_match": true,
+    "offline": true,
+    "model_manifest": [
+      {
+        "file": "config.json",
+        "bytes": 1696,
+        "sha256": "e2a9c56ad81cc8f082e74e5b0745e94b0f5ea1c382d1f2ece1396c39e3b71e26"
+      },
+      {
+        "file": "encoder.json",
+        "bytes": 2472,
+        "sha256": "a99beddd0486759e73147fba13be03f5fea91cb0e15fc247889367a44be2e55d"
+      },
+      {
+        "file": "model.safetensors",
+        "bytes": 498662040,
+        "sha256": "eb130783711eb3d3cac74bc5e237546439deb2aa9cb09100ff0b87bdf7a54fb8"
+      },
+      {
+        "file": "tokenizer.json",
+        "bytes": 3558740,
+        "sha256": "fdebe197cabe6cd156c7b8f3daa09b9b43388143f857bc64561e98375f8c5267"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 387,
+        "sha256": "f533a1dcffed498a037a5f8d0ae4dcbd08e202887edf57edaf213d90154007e0"
+      },
+      {
+        "file": "training_args.bin",
+        "bytes": 5201,
+        "sha256": "da1dd7c66860fd4bfdab7cd6f341388294e8f45194336c6e3561924a422aa631"
+      }
+    ]
+  },
+  {
+    "fold": 2,
+    "run_id": "a6c20f247d695406",
+    "status": "passed",
+    "rows": 540,
+    "max_probability_difference": 0.0,
+    "argmax_agreement": 1.0,
+    "metrics_match": true,
+    "partition_ids_match": true,
+    "offline": true,
+    "model_manifest": [
+      {
+        "file": "config.json",
+        "bytes": 1696,
+        "sha256": "e2a9c56ad81cc8f082e74e5b0745e94b0f5ea1c382d1f2ece1396c39e3b71e26"
+      },
+      {
+        "file": "encoder.json",
+        "bytes": 2472,
+        "sha256": "3d004de011678a40ee7efba87e814044b83fd66279812d2ff912b1bb94421194"
+      },
+      {
+        "file": "model.safetensors",
+        "bytes": 498662040,
+        "sha256": "6d0f075c019d40bf59211c475e1fea86aa66665002af0387ad0bd4fd9ae8cb53"
+      },
+      {
+        "file": "tokenizer.json",
+        "bytes": 3558740,
+        "sha256": "fdebe197cabe6cd156c7b8f3daa09b9b43388143f857bc64561e98375f8c5267"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 387,
+        "sha256": "f533a1dcffed498a037a5f8d0ae4dcbd08e202887edf57edaf213d90154007e0"
+      },
+      {
+        "file": "training_args.bin",
+        "bytes": 5201,
+        "sha256": "252375f59fd3fa7845bb9bb3b8069750ec7d01eb7a53c4c57c9f985a17dadba1"
+      }
+    ]
+  },
+  {
+    "fold": 3,
+    "run_id": "a6c20f247d695406",
+    "status": "passed",
+    "rows": 540,
+    "max_probability_difference": 0.0,
+    "argmax_agreement": 1.0,
+    "metrics_match": true,
+    "partition_ids_match": true,
+    "offline": true,
+    "model_manifest": [
+      {
+        "file": "config.json",
+        "bytes": 1696,
+        "sha256": "e2a9c56ad81cc8f082e74e5b0745e94b0f5ea1c382d1f2ece1396c39e3b71e26"
+      },
+      {
+        "file": "encoder.json",
+        "bytes": 2469,
+        "sha256": "12d12ae762ee348c77bb1ac03f29a72e9282c16bdd78b5fdec46e9aea213ee09"
+      },
+      {
+        "file": "model.safetensors",
+        "bytes": 498662040,
+        "sha256": "d2060b2886458af4f742544a82eefe0c6708a32616e3daa73f068d9e348b78d7"
+      },
+      {
+        "file": "tokenizer.json",
+        "bytes": 3558740,
+        "sha256": "fdebe197cabe6cd156c7b8f3daa09b9b43388143f857bc64561e98375f8c5267"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 387,
+        "sha256": "f533a1dcffed498a037a5f8d0ae4dcbd08e202887edf57edaf213d90154007e0"
+      },
+      {
+        "file": "training_args.bin",
+        "bytes": 5201,
+        "sha256": "4a2f1853f19db4c31765ef6dbbaa772b6303177262f3dd78a2fe441bde6e5ffe"
+      }
+    ]
+  },
+  {
+    "fold": 4,
+    "run_id": "a6c20f247d695406",
+    "status": "passed",
+    "rows": 539,
+    "max_probability_difference": 0.0,
+    "argmax_agreement": 1.0,
+    "metrics_match": true,
+    "partition_ids_match": true,
+    "offline": true,
+    "model_manifest": [
+      {
+        "file": "config.json",
+        "bytes": 1696,
+        "sha256": "e2a9c56ad81cc8f082e74e5b0745e94b0f5ea1c382d1f2ece1396c39e3b71e26"
+      },
+      {
+        "file": "encoder.json",
+        "bytes": 2469,
+        "sha256": "4bd1ee3c03ffabde97fdbce2483c6ac63f7fc9c6c9292c82ba30008812b58203"
+      },
+      {
+        "file": "model.safetensors",
+        "bytes": 498662040,
+        "sha256": "362fbfa14aa8911620d803367421d082ce677e35b4faa4770e336269603cae83"
+      },
+      {
+        "file": "tokenizer.json",
+        "bytes": 3558740,
+        "sha256": "fdebe197cabe6cd156c7b8f3daa09b9b43388143f857bc64561e98375f8c5267"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 387,
+        "sha256": "f533a1dcffed498a037a5f8d0ae4dcbd08e202887edf57edaf213d90154007e0"
+      },
+      {
+        "file": "training_args.bin",
+        "bytes": 5201,
+        "sha256": "be764f21dc21ebf904693a59d6ffbee62027f9f7a32c806732eff4570582ad62"
+      }
+    ]
+  }
+]

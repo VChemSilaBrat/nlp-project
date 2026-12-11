@@ -1,0 +1,37 @@
+{
+  "scope": "four group-held-out calibrator splits inside inner validation",
+  "results": [
+    {
+      "method": "raw",
+      "inner_group_cv_ba": 0.3173309178743961,
+      "inner_group_cv_log_loss": 1.886844390252849
+    },
+    {
+      "method": "temperature",
+      "inner_group_cv_ba": 0.319645732689211,
+      "inner_group_cv_log_loss": 1.8574989319596322
+    },
+    {
+      "method": "bias_0.01",
+      "inner_group_cv_ba": 0.3520531400966183,
+      "inner_group_cv_log_loss": 1.76779410943335
+    },
+    {
+      "method": "bias_0.1",
+      "inner_group_cv_ba": 0.3497383252818035,
+      "inner_group_cv_log_loss": 1.7817923738322166
+    },
+    {
+      "method": "bias_1.0",
+      "inner_group_cv_ba": 0.3196457326892109,
+      "inner_group_cv_log_loss": 1.8320002098201864
+    }
+  ],
+  "selected": {
+    "method": "bias_0.01",
+    "inner_group_cv_ba": 0.3520531400966183,
+    "inner_group_cv_log_loss": 1.76779410943335
+  },
+  "outer_scores_computed": false,
+  "fold": 0
+}

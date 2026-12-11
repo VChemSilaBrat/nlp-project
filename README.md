@@ -23,6 +23,7 @@ git clone https://github.com/NVIDIA/nvidia-kaggle.git ../nvidia-kaggle
 ## План по работе
 
 Общие folds, формат предсказаний и метрики — в [протоколе оценки](docs/evaluation.md).
+Код энкодера и команды запуска — в [docs/encoder.md](docs/encoder.md).
 
 1. Изучить данные и зафиксировать общее разбиение по `prompt_id`.
 2. Сделать baseline: символьный и словесный TF-IDF с линейным классификатором.

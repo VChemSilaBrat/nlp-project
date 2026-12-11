@@ -1,0 +1,22 @@
+{
+  "device": "cuda:0",
+  "precision": "fp16",
+  "rows": 8,
+  "models": 10,
+  "bundle_id": "5bdfa0908cea3228",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.13.1",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "1.24.0",
+    "safetensors": "0.8.0",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1"
+  },
+  "gpu": "Tesla T4",
+  "elapsed_seconds": 40.826899707000024,
+  "synthetic_max_probability_difference": 0.00015977086922230876,
+  "synthetic_tolerance": 0.005,
+  "synthetic_argmax_agreement": 1.0
+}

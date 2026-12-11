@@ -1,0 +1,134 @@
+{
+  "style_anna62__vs__length": {
+    "baseline": "length",
+    "candidate": "style_anna62",
+    "baseline_ba": 0.07224459358687546,
+    "candidate_ba": 0.30302510564255525,
+    "delta_ba_pp": 23.078051205567977,
+    "ci95_pp": [
+      21.185912254536415,
+      24.930897340293313
+    ]
+  },
+  "style_vova_catboost__vs__style_anna62": {
+    "baseline": "style_anna62",
+    "candidate": "style_vova_catboost",
+    "baseline_ba": 0.30302510564255525,
+    "candidate_ba": 0.3367312950534427,
+    "delta_ba_pp": 3.3706189410887433,
+    "ci95_pp": [
+      1.7347518700966984,
+      4.963970010278735
+    ]
+  },
+  "style_vova_catboost__vs__style_vova_logreg": {
+    "baseline": "style_vova_logreg",
+    "candidate": "style_vova_catboost",
+    "baseline_ba": 0.32375341784737754,
+    "candidate_ba": 0.3367312950534427,
+    "delta_ba_pp": 1.2977877206065136,
+    "ci95_pp": [
+      -0.2967935217096289,
+      2.8888888888888884
+    ]
+  },
+  "early_fusion_tfidf_style_vova__vs__tfidf_tuned": {
+    "baseline": "tfidf_tuned",
+    "candidate": "early_fusion_tfidf_style_vova",
+    "baseline_ba": 0.3293114591101169,
+    "candidate_ba": 0.35634103902560277,
+    "delta_ba_pp": 2.7029579915485877,
+    "ci95_pp": [
+      0.8468468468468471,
+      4.701701701701701
+    ]
+  },
+  "late_fusion_tfidf_style_vova__vs__tfidf_tuned": {
+    "baseline": "tfidf_tuned",
+    "candidate": "late_fusion_tfidf_style_vova",
+    "baseline_ba": 0.3293114591101169,
+    "candidate_ba": 0.3741287596321154,
+    "delta_ba_pp": 4.48173005219985,
+    "ci95_pp": [
+      2.703703703703704,
+      6.25925925925926
+    ]
+  },
+  "late_fusion_tfidf_style_vova__vs__ensemble_anna": {
+    "baseline": "ensemble_anna",
+    "candidate": "late_fusion_tfidf_style_vova",
+    "baseline_ba": 0.358197862291822,
+    "candidate_ba": 0.3741287596321154,
+    "delta_ba_pp": 1.5930897340293404,
+    "ci95_pp": [
+      0.2222222222222221,
+      2.9259259259259256
+    ]
+  },
+  "calibrated_encoder__vs__ensemble_anna": {
+    "baseline": "ensemble_anna",
+    "candidate": "calibrated_encoder",
+    "baseline_ba": 0.358197862291822,
+    "candidate_ba": 0.3685831469052946,
+    "delta_ba_pp": 1.03852846134726,
+    "ci95_pp": [
+      -0.9629878200348002,
+      3.0760626398210293
+    ]
+  },
+  "calibrated_encoder__vs__late_fusion_tfidf_style_vova": {
+    "baseline": "late_fusion_tfidf_style_vova",
+    "candidate": "calibrated_encoder",
+    "baseline_ba": 0.3741287596321154,
+    "candidate_ba": 0.3685831469052946,
+    "delta_ba_pp": -0.5545612726820803,
+    "ci95_pp": [
+      -2.558307720472149,
+      1.5185185185185184
+    ]
+  },
+  "blend_encoder_50_50_late_vova__vs__calibrated_encoder": {
+    "baseline": "calibrated_encoder",
+    "candidate": "blend_encoder_50_50_late_vova",
+    "baseline_ba": 0.3685831469052946,
+    "candidate_ba": 0.40116331096196867,
+    "delta_ba_pp": 3.2580164056674077,
+    "ci95_pp": [
+      2.037037037037037,
+      4.479970021041449
+    ]
+  },
+  "blend_encoder_60_40_late_vova__vs__calibrated_encoder": {
+    "baseline": "calibrated_encoder",
+    "candidate": "blend_encoder_60_40_late_vova",
+    "baseline_ba": 0.3685831469052946,
+    "candidate_ba": 0.3937608749689287,
+    "delta_ba_pp": 2.5177728063634106,
+    "ci95_pp": [
+      1.4809686364216565,
+      3.5920921760686864
+    ]
+  },
+  "blend_encoder_70_30_style_vova__vs__calibrated_encoder": {
+    "baseline": "calibrated_encoder",
+    "candidate": "blend_encoder_70_30_style_vova",
+    "baseline_ba": 0.3685831469052946,
+    "candidate_ba": 0.38672383793189163,
+    "delta_ba_pp": 1.8140691026597044,
+    "ci95_pp": [
+      0.8893893893893895,
+      2.7397464578672635
+    ]
+  },
+  "blend_encoder_nested_late_vova__vs__calibrated_encoder": {
+    "baseline": "calibrated_encoder",
+    "candidate": "blend_encoder_nested_late_vova",
+    "baseline_ba": 0.3685831469052946,
+    "candidate_ba": 0.42339050459855826,
+    "delta_ba_pp": 5.480735769326367,
+    "ci95_pp": [
+      4.037037037037036,
+      6.924453144419587
+    ]
+  }
+}

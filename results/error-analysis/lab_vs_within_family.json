@@ -1,0 +1,387 @@
+{
+  "Lab-level (6 providers)": {
+    "n_rows": 2699,
+    "n_classes": 6,
+    "chance_ba": 0.16666666666666666,
+    "balanced_accuracy": 0.4785137219997033,
+    "macro_f1": 0.46733089004306105,
+    "ba_over_chance_ratio": 2.87108233199822,
+    "group_shap_share_pct": {
+      "length": 1.8093849413479428,
+      "punctuation_typography": 47.801450598716904,
+      "lexical_richness": 12.380523786600081,
+      "syntactic_voice": 9.943790295442883,
+      "function_discourse": 28.06485037789219
+    },
+    "top_features": [
+      {
+        "feature": "punct_em_dash",
+        "group": "punctuation_typography",
+        "shap": 0.4803897112884831
+      },
+      {
+        "feature": "punct_straight_apos",
+        "group": "punctuation_typography",
+        "shap": 0.2506812332857939
+      },
+      {
+        "feature": "punct_colon",
+        "group": "punctuation_typography",
+        "shap": 0.20441377887575604
+      },
+      {
+        "feature": "em_dash_unspaced_rate",
+        "group": "punctuation_typography",
+        "shap": 0.1422892586507947
+      },
+      {
+        "feature": "curly_apos_share",
+        "group": "punctuation_typography",
+        "shap": 0.1401823593206092
+      },
+      {
+        "feature": "suffix_ly_ratio",
+        "group": "lexical_richness",
+        "shap": 0.12426212089656659
+      },
+      {
+        "feature": "word_of",
+        "group": "function_discourse",
+        "shap": 0.11085161230876817
+      },
+      {
+        "feature": "punct_semicolon",
+        "group": "punctuation_typography",
+        "shap": 0.09749232793193494
+      },
+      {
+        "feature": "punct_curly_apos",
+        "group": "punctuation_typography",
+        "shap": 0.09670945184085161
+      },
+      {
+        "feature": "punct_per_word",
+        "group": "syntactic_voice",
+        "shap": 0.08707308824889214
+      },
+      {
+        "feature": "comma_and_rate",
+        "group": "punctuation_typography",
+        "shap": 0.0850442910661626
+      },
+      {
+        "feature": "word_an",
+        "group": "function_discourse",
+        "shap": 0.07410194627428901
+      }
+    ]
+  },
+  "Within Anthropic (5 models)": {
+    "n_rows": 749,
+    "n_classes": 5,
+    "chance_ba": 0.2,
+    "balanced_accuracy": 0.46581655480984335,
+    "macro_f1": 0.4638783113290243,
+    "ba_over_chance_ratio": 2.329082774049217,
+    "group_shap_share_pct": {
+      "length": 4.567561794823916,
+      "punctuation_typography": 25.87838824047846,
+      "lexical_richness": 17.869451888896972,
+      "syntactic_voice": 17.093684151208738,
+      "function_discourse": 34.59091392459191
+    },
+    "top_features": [
+      {
+        "feature": "em_dash_spaced_rate",
+        "group": "punctuation_typography",
+        "shap": 0.1287687974655229
+      },
+      {
+        "feature": "punct_colon",
+        "group": "punctuation_typography",
+        "shap": 0.12197583555330921
+      },
+      {
+        "feature": "punct_semicolon",
+        "group": "punctuation_typography",
+        "shap": 0.09907060784731431
+      },
+      {
+        "feature": "mean_word_length",
+        "group": "lexical_richness",
+        "shap": 0.09477196988439904
+      },
+      {
+        "feature": "punct_per_word",
+        "group": "syntactic_voice",
+        "shap": 0.0877220891801135
+      },
+      {
+        "feature": "punct_comma",
+        "group": "punctuation_typography",
+        "shap": 0.08491989724995622
+      },
+      {
+        "feature": "word_the",
+        "group": "function_discourse",
+        "shap": 0.08148410185946131
+      },
+      {
+        "feature": "word_this",
+        "group": "function_discourse",
+        "shap": 0.07955673290480403
+      },
+      {
+        "feature": "long_word_ratio",
+        "group": "lexical_richness",
+        "shap": 0.06807038850505745
+      },
+      {
+        "feature": "cv_sentence_words",
+        "group": "syntactic_voice",
+        "shap": 0.06735156103794794
+      },
+      {
+        "feature": "suffix_ing_ratio",
+        "group": "lexical_richness",
+        "shap": 0.06327099820500666
+      },
+      {
+        "feature": "em_dash_unspaced_rate",
+        "group": "punctuation_typography",
+        "shap": 0.06253824783630438
+      }
+    ]
+  },
+  "Within Google (4 models)": {
+    "n_rows": 600,
+    "n_classes": 4,
+    "chance_ba": 0.25,
+    "balanced_accuracy": 0.44833333333333336,
+    "macro_f1": 0.44228973791671056,
+    "ba_over_chance_ratio": 1.7933333333333334,
+    "group_shap_share_pct": {
+      "length": 6.197253595164322,
+      "punctuation_typography": 12.562046731200937,
+      "lexical_richness": 19.90059672117456,
+      "syntactic_voice": 16.001512144698346,
+      "function_discourse": 45.338590807761825
+    },
+    "top_features": [
+      {
+        "feature": "word_a",
+        "group": "function_discourse",
+        "shap": 0.19596927721532553
+      },
+      {
+        "feature": "word_an",
+        "group": "function_discourse",
+        "shap": 0.15269050271201765
+      },
+      {
+        "feature": "uppercase_ratio",
+        "group": "punctuation_typography",
+        "shap": 0.08361339537442396
+      },
+      {
+        "feature": "mean_sentence_chars",
+        "group": "syntactic_voice",
+        "shap": 0.07992365223142124
+      },
+      {
+        "feature": "dis_legomena_ratio",
+        "group": "lexical_richness",
+        "shap": 0.07387627443747719
+      },
+      {
+        "feature": "mean_word_length",
+        "group": "lexical_richness",
+        "shap": 0.06877096257409143
+      },
+      {
+        "feature": "punct_per_sentence",
+        "group": "syntactic_voice",
+        "shap": 0.06826960386026291
+      },
+      {
+        "feature": "min_sentence_words",
+        "group": "length",
+        "shap": 0.061230564222619306
+      },
+      {
+        "feature": "type_token_ratio",
+        "group": "lexical_richness",
+        "shap": 0.05606408160142878
+      },
+      {
+        "feature": "suffix_ed_ratio",
+        "group": "lexical_richness",
+        "shap": 0.05099515509535435
+      },
+      {
+        "feature": "word_into",
+        "group": "function_discourse",
+        "shap": 0.04967582348072201
+      },
+      {
+        "feature": "punct_period",
+        "group": "punctuation_typography",
+        "shap": 0.04849478882697281
+      }
+    ]
+  },
+  "Within GLM (2 models)": {
+    "n_rows": 300,
+    "n_classes": 2,
+    "chance_ba": 0.5,
+    "balanced_accuracy": 0.52,
+    "macro_f1": 0.5192307692307692,
+    "ba_over_chance_ratio": 1.04,
+    "group_shap_share_pct": {
+      "length": 4.730318311323053,
+      "punctuation_typography": 12.655208201554103,
+      "lexical_richness": 18.195651412936996,
+      "syntactic_voice": 15.194651198977818,
+      "function_discourse": 49.22417087520802
+    },
+    "top_features": [
+      {
+        "feature": "third_person_ratio",
+        "group": "syntactic_voice",
+        "shap": 0.07863829907346075
+      },
+      {
+        "feature": "discourse_marker_ratio",
+        "group": "function_discourse",
+        "shap": 0.07261379007744652
+      },
+      {
+        "feature": "word_through",
+        "group": "function_discourse",
+        "shap": 0.05987676788002265
+      },
+      {
+        "feature": "punct_semicolon",
+        "group": "punctuation_typography",
+        "shap": 0.057841388731500555
+      },
+      {
+        "feature": "guiraud_r",
+        "group": "lexical_richness",
+        "shap": 0.056301468035625496
+      },
+      {
+        "feature": "suffix_ly_ratio",
+        "group": "lexical_richness",
+        "shap": 0.05291259200536219
+      },
+      {
+        "feature": "suffix_ed_ratio",
+        "group": "lexical_richness",
+        "shap": 0.05163756848224537
+      },
+      {
+        "feature": "word_the",
+        "group": "function_discourse",
+        "shap": 0.051552199227074214
+      },
+      {
+        "feature": "word_into",
+        "group": "function_discourse",
+        "shap": 0.04684727907805322
+      },
+      {
+        "feature": "std_sentence_words",
+        "group": "syntactic_voice",
+        "shap": 0.04584907120851897
+      },
+      {
+        "feature": "commas_per_sentence",
+        "group": "syntactic_voice",
+        "shap": 0.045081684230056054
+      },
+      {
+        "feature": "word_a",
+        "group": "function_discourse",
+        "shap": 0.04480659101373346
+      }
+    ]
+  },
+  "Within OpenAI (5 models)": {
+    "n_rows": 750,
+    "n_classes": 5,
+    "chance_ba": 0.2,
+    "balanced_accuracy": 0.40800000000000003,
+    "macro_f1": 0.39915207720398044,
+    "ba_over_chance_ratio": 2.04,
+    "group_shap_share_pct": {
+      "length": 4.553559590111269,
+      "punctuation_typography": 17.00462428344208,
+      "lexical_richness": 19.41327753726434,
+      "syntactic_voice": 18.289198373473106,
+      "function_discourse": 40.739340215709205
+    },
+    "top_features": [
+      {
+        "feature": "punct_per_sentence",
+        "group": "syntactic_voice",
+        "shap": 0.1456711433730999
+      },
+      {
+        "feature": "commas_per_sentence",
+        "group": "syntactic_voice",
+        "shap": 0.09557492498726465
+      },
+      {
+        "feature": "punct_semicolon",
+        "group": "punctuation_typography",
+        "shap": 0.07856756739780069
+      },
+      {
+        "feature": "suffix_ly_ratio",
+        "group": "lexical_richness",
+        "shap": 0.07200610858843279
+      },
+      {
+        "feature": "word_as",
+        "group": "function_discourse",
+        "shap": 0.06875752384483569
+      },
+      {
+        "feature": "mean_word_length",
+        "group": "lexical_richness",
+        "shap": 0.06077656858937408
+      },
+      {
+        "feature": "word_is",
+        "group": "function_discourse",
+        "shap": 0.058733336286803044
+      },
+      {
+        "feature": "punct_comma",
+        "group": "punctuation_typography",
+        "shap": 0.05580139884097765
+      },
+      {
+        "feature": "word_a",
+        "group": "function_discourse",
+        "shap": 0.0547699297239323
+      },
+      {
+        "feature": "suffix_ing_ratio",
+        "group": "lexical_richness",
+        "shap": 0.0523107471364619
+      },
+      {
+        "feature": "long_word_ratio",
+        "group": "lexical_richness",
+        "shap": 0.05073386048475962
+      },
+      {
+        "feature": "word_while",
+        "group": "function_discourse",
+        "shap": 0.044786746303500206
+      }
+    ]
+  }
+}

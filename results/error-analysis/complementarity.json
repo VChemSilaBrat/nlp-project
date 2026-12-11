@@ -1,0 +1,289 @@
+{
+  "pairwise_prediction_agreement": {
+    "style_vova_catboost": {
+      "style_vova_catboost": 1.0,
+      "tfidf_tuned": 0.30307521304186735,
+      "late_fusion_tfidf_style_vova": 0.722860318636532,
+      "calibrated_encoder": 0.337532419414598,
+      "blend_encoder_50_50_late_vova": 0.4523897739903668
+    },
+    "tfidf_tuned": {
+      "style_vova_catboost": 0.30307521304186735,
+      "tfidf_tuned": 1.0,
+      "late_fusion_tfidf_style_vova": 0.5279733234531307,
+      "calibrated_encoder": 0.2978881067061875,
+      "blend_encoder_50_50_late_vova": 0.3831048536494998
+    },
+    "late_fusion_tfidf_style_vova": {
+      "style_vova_catboost": 0.722860318636532,
+      "tfidf_tuned": 0.5279733234531307,
+      "late_fusion_tfidf_style_vova": 1.0,
+      "calibrated_encoder": 0.36013338273434603,
+      "blend_encoder_50_50_late_vova": 0.5020377917747314
+    },
+    "calibrated_encoder": {
+      "style_vova_catboost": 0.337532419414598,
+      "tfidf_tuned": 0.2978881067061875,
+      "late_fusion_tfidf_style_vova": 0.36013338273434603,
+      "calibrated_encoder": 1.0,
+      "blend_encoder_50_50_late_vova": 0.8065950351982215
+    },
+    "blend_encoder_50_50_late_vova": {
+      "style_vova_catboost": 0.4523897739903668,
+      "tfidf_tuned": 0.3831048536494998,
+      "late_fusion_tfidf_style_vova": 0.5020377917747314,
+      "calibrated_encoder": 0.8065950351982215,
+      "blend_encoder_50_50_late_vova": 1.0
+    }
+  },
+  "pairwise_correctness_correlation": {
+    "style_vova_catboost": {
+      "style_vova_catboost": 1.0,
+      "tfidf_tuned": 0.236180659192534,
+      "late_fusion_tfidf_style_vova": 0.6947281450740266,
+      "calibrated_encoder": 0.28582192766422326,
+      "blend_encoder_50_50_late_vova": 0.4242510748730767
+    },
+    "tfidf_tuned": {
+      "style_vova_catboost": 0.236180659192534,
+      "tfidf_tuned": 1.0,
+      "late_fusion_tfidf_style_vova": 0.5153124469937914,
+      "calibrated_encoder": 0.2226654249161867,
+      "blend_encoder_50_50_late_vova": 0.3301601617335397
+    },
+    "late_fusion_tfidf_style_vova": {
+      "style_vova_catboost": 0.6947281450740267,
+      "tfidf_tuned": 0.5153124469937914,
+      "late_fusion_tfidf_style_vova": 1.0,
+      "calibrated_encoder": 0.2978166868793193,
+      "blend_encoder_50_50_late_vova": 0.47131104279024555
+    },
+    "calibrated_encoder": {
+      "style_vova_catboost": 0.2858219276642233,
+      "tfidf_tuned": 0.22266542491618674,
+      "late_fusion_tfidf_style_vova": 0.2978166868793193,
+      "calibrated_encoder": 1.0,
+      "blend_encoder_50_50_late_vova": 0.7877179847415986
+    },
+    "blend_encoder_50_50_late_vova": {
+      "style_vova_catboost": 0.4242510748730767,
+      "tfidf_tuned": 0.3301601617335397,
+      "late_fusion_tfidf_style_vova": 0.47131104279024555,
+      "calibrated_encoder": 0.7877179847415985,
+      "blend_encoder_50_50_late_vova": 1.0
+    }
+  },
+  "three_way_breakdown": {
+    "n_rows": 2699,
+    "all_3_correct": 296,
+    "only_encoder_correct": 316,
+    "only_tfidf_correct": 280,
+    "only_style_correct": 253,
+    "enc_and_tfidf_only": 168,
+    "enc_and_style_only": 215,
+    "tfidf_and_style_only": 145,
+    "all_3_wrong": 1026,
+    "oracle_any_of_3_accuracy": 0.6198592071137459,
+    "oracle_any_of_3_ba": 0.6197738006462837
+  },
+  "per_class_recall": [
+    {
+      "model": "claude-fable-5",
+      "provider": "Anthropic",
+      "support": 149,
+      "recall_style_vova_catboost": 0.174496644295302,
+      "recall_tfidf_tuned": 0.14093959731543623,
+      "recall_late_fusion_tfidf_style_vova": 0.1476510067114094,
+      "recall_calibrated_encoder": 0.174496644295302,
+      "recall_blend_encoder_50_50_late_vova": 0.14093959731543623,
+      "diff_encoder_minus_style_pp": 0.0
+    },
+    {
+      "model": "claude-opus-4-6",
+      "provider": "Anthropic",
+      "support": 150,
+      "recall_style_vova_catboost": 0.44666666666666666,
+      "recall_tfidf_tuned": 0.42,
+      "recall_late_fusion_tfidf_style_vova": 0.49333333333333335,
+      "recall_calibrated_encoder": 0.5866666666666667,
+      "recall_blend_encoder_50_50_late_vova": 0.6333333333333333,
+      "diff_encoder_minus_style_pp": 14.000000000000002
+    },
+    {
+      "model": "claude-opus-4-8",
+      "provider": "Anthropic",
+      "support": 150,
+      "recall_style_vova_catboost": 0.22666666666666666,
+      "recall_tfidf_tuned": 0.26,
+      "recall_late_fusion_tfidf_style_vova": 0.2733333333333333,
+      "recall_calibrated_encoder": 0.36,
+      "recall_blend_encoder_50_50_late_vova": 0.38666666666666666,
+      "diff_encoder_minus_style_pp": 13.333333333333334
+    },
+    {
+      "model": "claude-opus-5",
+      "provider": "Anthropic",
+      "support": 150,
+      "recall_style_vova_catboost": 0.49333333333333335,
+      "recall_tfidf_tuned": 0.6,
+      "recall_late_fusion_tfidf_style_vova": 0.64,
+      "recall_calibrated_encoder": 0.6133333333333333,
+      "recall_blend_encoder_50_50_late_vova": 0.6733333333333333,
+      "diff_encoder_minus_style_pp": 11.999999999999995
+    },
+    {
+      "model": "claude-sonnet-5",
+      "provider": "Anthropic",
+      "support": 150,
+      "recall_style_vova_catboost": 0.4533333333333333,
+      "recall_tfidf_tuned": 0.31333333333333335,
+      "recall_late_fusion_tfidf_style_vova": 0.48,
+      "recall_calibrated_encoder": 0.37333333333333335,
+      "recall_blend_encoder_50_50_late_vova": 0.43333333333333335,
+      "diff_encoder_minus_style_pp": -7.9999999999999964
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "provider": "Google",
+      "support": 150,
+      "recall_style_vova_catboost": 0.6533333333333333,
+      "recall_tfidf_tuned": 0.6933333333333334,
+      "recall_late_fusion_tfidf_style_vova": 0.7533333333333333,
+      "recall_calibrated_encoder": 0.7733333333333333,
+      "recall_blend_encoder_50_50_late_vova": 0.8133333333333334,
+      "diff_encoder_minus_style_pp": 12.0
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "provider": "Google",
+      "support": 150,
+      "recall_style_vova_catboost": 0.32666666666666666,
+      "recall_tfidf_tuned": 0.44666666666666666,
+      "recall_late_fusion_tfidf_style_vova": 0.4266666666666667,
+      "recall_calibrated_encoder": 0.30666666666666664,
+      "recall_blend_encoder_50_50_late_vova": 0.3466666666666667,
+      "diff_encoder_minus_style_pp": -2.0000000000000018
+    },
+    {
+      "model": "gemini-3.7-flash",
+      "provider": "Google",
+      "support": 150,
+      "recall_style_vova_catboost": 0.36,
+      "recall_tfidf_tuned": 0.34,
+      "recall_late_fusion_tfidf_style_vova": 0.3933333333333333,
+      "recall_calibrated_encoder": 0.36,
+      "recall_blend_encoder_50_50_late_vova": 0.38,
+      "diff_encoder_minus_style_pp": 0.0
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "provider": "Google",
+      "support": 150,
+      "recall_style_vova_catboost": 0.3,
+      "recall_tfidf_tuned": 0.34,
+      "recall_late_fusion_tfidf_style_vova": 0.35333333333333333,
+      "recall_calibrated_encoder": 0.28,
+      "recall_blend_encoder_50_50_late_vova": 0.32666666666666666,
+      "diff_encoder_minus_style_pp": -1.9999999999999962
+    },
+    {
+      "model": "glm-5.3",
+      "provider": "GLM",
+      "support": 150,
+      "recall_style_vova_catboost": 0.17333333333333334,
+      "recall_tfidf_tuned": 0.16,
+      "recall_late_fusion_tfidf_style_vova": 0.17333333333333334,
+      "recall_calibrated_encoder": 0.15333333333333332,
+      "recall_blend_encoder_50_50_late_vova": 0.2,
+      "diff_encoder_minus_style_pp": -2.0000000000000018
+    },
+    {
+      "model": "glm-5.3-flash",
+      "provider": "GLM",
+      "support": 150,
+      "recall_style_vova_catboost": 0.20666666666666667,
+      "recall_tfidf_tuned": 0.19333333333333333,
+      "recall_late_fusion_tfidf_style_vova": 0.18666666666666668,
+      "recall_calibrated_encoder": 0.17333333333333334,
+      "recall_blend_encoder_50_50_late_vova": 0.20666666666666667,
+      "diff_encoder_minus_style_pp": -3.3333333333333326
+    },
+    {
+      "model": "gpt-5.5",
+      "provider": "OpenAI",
+      "support": 150,
+      "recall_style_vova_catboost": 0.4266666666666667,
+      "recall_tfidf_tuned": 0.28,
+      "recall_late_fusion_tfidf_style_vova": 0.3933333333333333,
+      "recall_calibrated_encoder": 0.2866666666666667,
+      "recall_blend_encoder_50_50_late_vova": 0.3466666666666667,
+      "diff_encoder_minus_style_pp": -14.000000000000002
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "provider": "OpenAI",
+      "support": 150,
+      "recall_style_vova_catboost": 0.28,
+      "recall_tfidf_tuned": 0.32,
+      "recall_late_fusion_tfidf_style_vova": 0.32666666666666666,
+      "recall_calibrated_encoder": 0.4,
+      "recall_blend_encoder_50_50_late_vova": 0.3933333333333333,
+      "diff_encoder_minus_style_pp": 12.0
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "provider": "OpenAI",
+      "support": 150,
+      "recall_style_vova_catboost": 0.16666666666666666,
+      "recall_tfidf_tuned": 0.14666666666666667,
+      "recall_late_fusion_tfidf_style_vova": 0.17333333333333334,
+      "recall_calibrated_encoder": 0.13333333333333333,
+      "recall_blend_encoder_50_50_late_vova": 0.15333333333333332,
+      "diff_encoder_minus_style_pp": -3.3333333333333326
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "provider": "OpenAI",
+      "support": 150,
+      "recall_style_vova_catboost": 0.20666666666666667,
+      "recall_tfidf_tuned": 0.28,
+      "recall_late_fusion_tfidf_style_vova": 0.26,
+      "recall_calibrated_encoder": 0.21333333333333335,
+      "recall_blend_encoder_50_50_late_vova": 0.23333333333333334,
+      "diff_encoder_minus_style_pp": 0.6666666666666682
+    },
+    {
+      "model": "gpt-6-astra",
+      "provider": "OpenAI",
+      "support": 150,
+      "recall_style_vova_catboost": 0.5533333333333333,
+      "recall_tfidf_tuned": 0.44,
+      "recall_late_fusion_tfidf_style_vova": 0.5933333333333334,
+      "recall_calibrated_encoder": 0.7266666666666667,
+      "recall_blend_encoder_50_50_late_vova": 0.7266666666666667,
+      "diff_encoder_minus_style_pp": 17.333333333333336
+    },
+    {
+      "model": "kimi-k3",
+      "provider": "Kimi",
+      "support": 150,
+      "recall_style_vova_catboost": 0.22,
+      "recall_tfidf_tuned": 0.26666666666666666,
+      "recall_late_fusion_tfidf_style_vova": 0.28,
+      "recall_calibrated_encoder": 0.24666666666666667,
+      "recall_blend_encoder_50_50_late_vova": 0.29333333333333333,
+      "diff_encoder_minus_style_pp": 2.666666666666667
+    },
+    {
+      "model": "qwen3.8-max",
+      "provider": "Qwen",
+      "support": 150,
+      "recall_style_vova_catboost": 0.3933333333333333,
+      "recall_tfidf_tuned": 0.2866666666666667,
+      "recall_late_fusion_tfidf_style_vova": 0.38666666666666666,
+      "recall_calibrated_encoder": 0.47333333333333333,
+      "recall_blend_encoder_50_50_late_vova": 0.5333333333333333,
+      "diff_encoder_minus_style_pp": 8.000000000000002
+    }
+  ]
+}

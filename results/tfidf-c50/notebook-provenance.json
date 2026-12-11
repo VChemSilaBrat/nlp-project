@@ -1,0 +1,14 @@
+{
+  "path": "01_classical_baselines.ipynb",
+  "sha256": "bacdfb29e8a545fbefaa9805e246666a774166ef86653cdc07a668df4684d3e7",
+  "reported_mean_fold_ba_c50": 0.3293103448275862,
+  "reported_best_ensemble_pooled_oof_ba": 0.358568,
+  "source_cells": [
+    11,
+    17,
+    19,
+    33,
+    34
+  ],
+  "protocol_id": "27814285d5038e03"
+}

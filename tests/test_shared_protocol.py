@@ -77,6 +77,59 @@ class SharedProtocolTests(unittest.TestCase):
         protocol = make_protocol(data)
         self.assertEqual(sum(len(protocol.split(data, fold).test) for fold in range(3)), len(data))
 
+    def test_unshuffled_protocol_matches_notebook_groupkfold(self):
+        from sklearn.model_selection import GroupKFold
+        protocol = build_protocol(self.data, "0" * 64, n_splits=3, shuffle=False)
+        expected = {}
+        for fold, (_, indices) in enumerate(GroupKFold(n_splits=3).split(self.data, groups=self.data["prompt_id"])):
+            expected.update({prompt: fold for prompt in self.data.iloc[indices]["prompt_id"]})
+        self.assertEqual(protocol.fold_by_prompt, expected)
+        reordered = build_protocol(self.data.sample(frac=1, random_state=13), "0" * 64,
+                                   n_splits=3, shuffle=False)
+        self.assertEqual(reordered.protocol_id, protocol.protocol_id)
+
+    def test_paired_comparison_aligns_ids_and_has_zero_difference_for_same_predictions(self):
+        from name_that_llm.comparison import compare_predictions
+        predictions = make_predictions(self.data, self.protocol, constant=True)
+        shuffled = predictions.sample(frac=1, random_state=7)
+        result = compare_predictions(self.data, predictions, shuffled, self.protocol, resamples=100)
+        self.assertEqual(result["pooled_ba_difference"], 0)
+        self.assertEqual(result["mean_fold_ba_difference"], 0)
+        self.assertEqual(result["paired_prompt_bootstrap"]["pooled_ba_difference_95ci"], [0, 0])
+
+    def test_paired_comparison_perfect_vs_always_wrong_and_rejects_missing_rows(self):
+        from name_that_llm.comparison import compare_predictions
+        perfect = make_predictions(self.data, self.protocol)
+        wrong = perfect.copy()
+        wrong[["p__a", "p__b"]] = wrong[["p__b", "p__a"]].to_numpy()
+        wrong["y_pred"] = wrong["y_true"].map({"a": "b", "b": "a"})
+        result = compare_predictions(self.data, wrong, perfect, self.protocol, resamples=100)
+        self.assertEqual(result["pooled_ba_difference"], 1)
+        self.assertEqual(result["paired_prompt_bootstrap"]["pooled_ba_difference_95ci"], [1, 1])
+        with self.assertRaisesRegex(ValueError, "coverage"):
+            compare_predictions(self.data, perfect.iloc[1:], perfect, self.protocol, resamples=100)
+
+    def test_oof_blend_aligns_rows_and_columns(self):
+        from name_that_llm.ensemble import blend_predictions
+        perfect = make_predictions(self.data, self.protocol)
+        constant = make_predictions(self.data, self.protocol, constant=True)
+        shuffled = constant.sample(frac=1, random_state=7).loc[:, list(reversed(constant.columns))]
+        blended = blend_predictions(self.data, [perfect, shuffled], self.protocol, weights=[3, 1])
+        scores = evaluate_predictions(self.data, blended, self.protocol)
+        self.assertEqual(scores["balanced_accuracy"], 1)
+        class_b = blended[blended["y_true"].eq("b")]
+        np.testing.assert_allclose(class_b["p__b"], 0.75)
+        np.testing.assert_allclose(class_b["p__a"], 0.25)
+
+    def test_oof_blend_rejects_partial_inputs_and_bad_weights(self):
+        from name_that_llm.ensemble import blend_predictions
+        predictions = make_predictions(self.data, self.protocol)
+        with self.assertRaisesRegex(ValueError, "coverage"):
+            blend_predictions(self.data, [predictions, predictions.iloc[1:]], self.protocol)
+        for weights in ([0, 0], [-1, 2], [float("nan"), 1], [1]):
+            with self.subTest(weights=weights), self.assertRaises(ValueError):
+                blend_predictions(self.data, [predictions, predictions], self.protocol, weights=weights)
+
     def test_changed_data_is_rejected(self):
         changed = self.data.copy()
         changed.loc[0, "text"] = "Changed text"

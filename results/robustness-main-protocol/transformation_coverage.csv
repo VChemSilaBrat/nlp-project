@@ -1,0 +1,10 @@
+transformation,changed_count,changed_fraction,mean_char_delta,mean_word_delta,min_chars_after,min_words_after,empty_after
+Original,0,0.0,0.0,0.0,230,37,0
+No Markdown,18,0.006669136717302705,-0.01778436457947388,0.0,230,37,0
+Normalize typography,1529,0.5665061133753242,0.0,0.0,230,37,0
+No em dash,1052,0.3897739903668025,0.0,0.0,230,37,0
+Normalized apostrophes,567,0.2100778065950352,0.0,0.0,230,37,0
+Lowercase,2699,1.0,0.0,0.0,230,37,0
+No punctuation,2699,1.0,0.0,0.0014820303816228233,230,37,0
+No stopwords,2699,1.0,-157.75101889588737,-48.4479436828455,167,18,0
+Combined normalization,2699,1.0,-0.01778436457947388,0.0003705075954057058,230,37,0

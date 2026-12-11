@@ -1,0 +1,18 @@
+{
+  "method": "fixed_probability_average",
+  "protocol_id": "27814285d5038e03",
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "sources": [
+    {
+      "path": "results/roberta-base-refit/oof.csv",
+      "sha256": "a7e27f167085d59797e3893c1a3e86d4d22aee4c6e921bf0d83a87a59e8f4cf9"
+    },
+    {
+      "path": "results/roberta-base-discriminative/oof.csv",
+      "sha256": "2ed40060a6ae298bef0ae84258d3d3598fb4448c9f1c771987652b8fc282c1cc"
+    }
+  ]
+}

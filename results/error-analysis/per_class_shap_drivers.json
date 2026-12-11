@@ -1,0 +1,1046 @@
+{
+  "claude-fable-5": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.45141446590423584,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.897
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2820647060871124,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.907
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.26583901047706604,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.86
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15242329239845276,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.986
+    },
+    {
+      "feature": "third_person_ratio",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.10100939869880676,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.799
+    },
+    {
+      "feature": "punct_curly_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.09504159539937973,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.884
+    },
+    {
+      "feature": "comma_but_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.0753386989235878,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.932
+    },
+    {
+      "feature": "word_not",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.07170473039150238,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.897
+    }
+  ],
+  "claude-opus-4-6": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.4224129319190979,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.89
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2730785608291626,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.883
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.22368371486663818,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.947
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.21069449186325073,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.938
+    },
+    {
+      "feature": "punct_per_word",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.1705784648656845,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.825
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15771551430225372,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.988
+    },
+    {
+      "feature": "punct_comma",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.12715868651866913,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.925
+    },
+    {
+      "feature": "punct_curly_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.09582599997520447,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.867
+    }
+  ],
+  "claude-opus-4-8": [
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.27208805084228516,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.827
+    },
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2186972200870514,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.853
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.16924965381622314,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.992
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.16255471110343933,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.95
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.14989222586154938,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.852
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.14705994725227356,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.936
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.11407123506069183,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.87
+    },
+    {
+      "feature": "punct_curly_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.10360446572303772,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.873
+    }
+  ],
+  "claude-opus-5": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.44058364629745483,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.897
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2938975393772125,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.856
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15018808841705322,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.985
+    },
+    {
+      "feature": "word_a",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.13833755254745483,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.945
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.13712042570114136,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.938
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.12361259758472443,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.945
+    },
+    {
+      "feature": "mean_word_length",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.11973457783460617,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.9
+    },
+    {
+      "feature": "long_word_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.09315887838602066,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.891
+    }
+  ],
+  "claude-sonnet-5": [
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.41111335158348083,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.891
+    },
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.30960920453071594,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.899
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.19915783405303955,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.907
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15544061362743378,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.985
+    },
+    {
+      "feature": "punct_per_sentence",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.14557982981204987,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.541
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.12009154260158539,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.843
+    },
+    {
+      "feature": "comma_and_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.11073824763298035,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.92
+    },
+    {
+      "feature": "word_the",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.10053787380456924,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.912
+    }
+  ],
+  "gemini-3.1-pro-preview": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.3985757529735565,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.888
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2929169535636902,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.927
+    },
+    {
+      "feature": "punct_per_sentence",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.2925666570663452,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.486
+    },
+    {
+      "feature": "word_of",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.24210357666015625,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.945
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.20872904360294342,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.939
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.20777572691440582,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.902
+    },
+    {
+      "feature": "comma_and_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15836551785469055,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.905
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15831589698791504,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.941
+    }
+  ],
+  "gemini-3.6-flash": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.42612597346305847,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.894
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2876741290092468,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.938
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.23088344931602478,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.915
+    },
+    {
+      "feature": "punct_per_word",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.20641522109508514,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.836
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.1973637491464615,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.915
+    },
+    {
+      "feature": "word_of",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.16521775722503662,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.952
+    },
+    {
+      "feature": "punct_per_sentence",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.16170799732208252,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.535
+    },
+    {
+      "feature": "comma_and_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.1350332647562027,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.921
+    }
+  ],
+  "gemini-3.7-flash": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.378984272480011,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.895
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2956826686859131,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.929
+    },
+    {
+      "feature": "word_an",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.2193998545408249,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.947
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.19597314298152924,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.906
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.18063440918922424,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.924
+    },
+    {
+      "feature": "word_a",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.17880846560001373,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.909
+    },
+    {
+      "feature": "punct_per_word",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.1694001704454422,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.806
+    },
+    {
+      "feature": "word_of",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.15723715722560883,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.95
+    }
+  ],
+  "gemini-3.8-flash": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.4093809425830841,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.897
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2511054575443268,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.932
+    },
+    {
+      "feature": "word_an",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.24109385907649994,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.948
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.22304973006248474,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.917
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.18951724469661713,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.929
+    },
+    {
+      "feature": "punct_per_sentence",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.16956670582294464,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.547
+    },
+    {
+      "feature": "word_a",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.1667114496231079,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.941
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.14814046025276184,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.849
+    }
+  ],
+  "glm-5.3": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.4616835415363312,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.918
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.25804898142814636,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.936
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2533343732357025,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.883
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15038332343101501,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.985
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.12766771018505096,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.909
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.0986640527844429,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.887
+    },
+    {
+      "feature": "punct_curly_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.09477508068084717,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.887
+    },
+    {
+      "feature": "third_person_ratio",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.08221720159053802,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.815
+    }
+  ],
+  "glm-5.3-flash": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.4078231751918793,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.91
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.34566009044647217,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.849
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.24983331561088562,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.93
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15476498007774353,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.987
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.12159324437379837,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.834
+    },
+    {
+      "feature": "dis_legomena_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.09937755018472672,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.847
+    },
+    {
+      "feature": "punct_curly_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.09782649576663971,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.883
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.07669588923454285,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.958
+    }
+  ],
+  "gpt-5.5": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2789199650287628,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.901
+    },
+    {
+      "feature": "punct_per_sentence",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.20777477324008942,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.561
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.19311192631721497,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.953
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.17897525429725647,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.929
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.1700730323791504,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.871
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.16699975728988647,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.932
+    },
+    {
+      "feature": "punct_per_word",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.14701628684997559,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.837
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.13603410124778748,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.931
+    }
+  ],
+  "gpt-5.6-luna": [
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.39216986298561096,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.866
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.21158546209335327,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.937
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.18949981033802032,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.991
+    },
+    {
+      "feature": "comma_and_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.12746907770633698,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.925
+    },
+    {
+      "feature": "punct_per_word",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.11178137362003326,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.813
+    },
+    {
+      "feature": "punct_curly_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.10513703525066376,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.838
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.09560390561819077,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.896
+    },
+    {
+      "feature": "word_of",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.09531563520431519,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.918
+    }
+  ],
+  "gpt-5.6-sol": [
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.41225695610046387,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.872
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.19248750805854797,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.992
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15721188485622406,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.925
+    },
+    {
+      "feature": "comma_and_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.14275102317333221,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.919
+    },
+    {
+      "feature": "word_of",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.1407742202281952,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.917
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.12879475951194763,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.939
+    },
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.11735987663269043,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.91
+    },
+    {
+      "feature": "punct_curly_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.11683214455842972,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.884
+    }
+  ],
+  "gpt-5.6-terra": [
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.3162326216697693,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.876
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.20599251985549927,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.932
+    },
+    {
+      "feature": "punct_per_sentence",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.15665818750858307,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.552
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15473628044128418,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.991
+    },
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.1347501277923584,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.848
+    },
+    {
+      "feature": "comma_and_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.11545836925506592,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.939
+    },
+    {
+      "feature": "word_a",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.10606350004673004,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.949
+    },
+    {
+      "feature": "word_of",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.10286363959312439,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.93
+    }
+  ],
+  "gpt-6-astra": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.2851456105709076,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.878
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.17606720328330994,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.93
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.16704121232032776,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.841
+    },
+    {
+      "feature": "punct_per_sentence",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.16055960953235626,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.541
+    },
+    {
+      "feature": "curly_apos_share",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.15456274151802063,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.992
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.12244414538145065,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.873
+    },
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.1145855262875557,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.865
+    },
+    {
+      "feature": "modal_verb_ratio",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.11228037625551224,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.886
+    }
+  ],
+  "kimi-k3": [
+    {
+      "feature": "punct_colon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.3389037847518921,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.939
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.27758651971817017,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.906
+    },
+    {
+      "feature": "punct_semicolon",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.26262006163597107,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.96
+    },
+    {
+      "feature": "word_of",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.19406716525554657,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.911
+    },
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.14384570717811584,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.907
+    },
+    {
+      "feature": "punct_per_word",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.13903602957725525,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.811
+    },
+    {
+      "feature": "punct_per_sentence",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.12891066074371338,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.579
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.11821026355028152,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.948
+    }
+  ],
+  "qwen3.8-max": [
+    {
+      "feature": "punct_em_dash",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.4195209741592407,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.905
+    },
+    {
+      "feature": "em_dash_unspaced_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.22286470234394073,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.919
+    },
+    {
+      "feature": "punct_straight_apos",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.16997158527374268,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.852
+    },
+    {
+      "feature": "comma_and_rate",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.14191216230392456,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.932
+    },
+    {
+      "feature": "punct_comma",
+      "group": "punctuation_typography",
+      "mean_abs_shap": 0.13795016705989838,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.914
+    },
+    {
+      "feature": "punct_per_word",
+      "group": "syntactic_voice",
+      "mean_abs_shap": 0.13238418102264404,
+      "direction": "high -> more likely",
+      "corr_value_shap": 0.828
+    },
+    {
+      "feature": "word_an",
+      "group": "function_discourse",
+      "mean_abs_shap": 0.12047051638364792,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.924
+    },
+    {
+      "feature": "suffix_ly_ratio",
+      "group": "lexical_richness",
+      "mean_abs_shap": 0.11319245398044586,
+      "direction": "low -> more likely",
+      "corr_value_shap": -0.889
+    }
+  ]
+}

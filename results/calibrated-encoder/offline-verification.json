@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "offline": true,
+  "folds": [
+    {
+      "fold": 0,
+      "rows": 540,
+      "max_probability_difference": 2.220446049250313e-16,
+      "class_predictions_identical": true,
+      "only_matching_outer_fold_models": true
+    },
+    {
+      "fold": 1,
+      "rows": 540,
+      "max_probability_difference": 2.220446049250313e-16,
+      "class_predictions_identical": true,
+      "only_matching_outer_fold_models": true
+    },
+    {
+      "fold": 2,
+      "rows": 540,
+      "max_probability_difference": 2.220446049250313e-16,
+      "class_predictions_identical": true,
+      "only_matching_outer_fold_models": true
+    },
+    {
+      "fold": 3,
+      "rows": 540,
+      "max_probability_difference": 2.220446049250313e-16,
+      "class_predictions_identical": true,
+      "only_matching_outer_fold_models": true
+    },
+    {
+      "fold": 4,
+      "rows": 539,
+      "max_probability_difference": 2.220446049250313e-16,
+      "class_predictions_identical": true,
+      "only_matching_outer_fold_models": true
+    }
+  ],
+  "metrics_match": true,
+  "max_probability_difference": 2.220446049250313e-16,
+  "public_example_rows": 3,
+  "deployment_checkpoints": 10,
+  "parquet_columns": [
+    "id",
+    "model"
+  ],
+  "competition_submission_uploaded": false,
+  "cli_matches_library_inference": true
+}

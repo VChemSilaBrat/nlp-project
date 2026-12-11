@@ -110,7 +110,7 @@ class Protocol:
         return result
 
 
-def build_protocol(data, source_sha256, *, seed=42, n_splits=5, inner_fraction=0.2):
+def build_protocol(data, source_sha256, *, seed=42, n_splits=5, inner_fraction=0.2, shuffle=True):
     validate_data(data)
     if not 0 < inner_fraction < 1:
         raise ValueError("inner_fraction must be between zero and one")
@@ -119,7 +119,7 @@ def build_protocol(data, source_sha256, *, seed=42, n_splits=5, inner_fraction=0
     ordered = data.sort_values("id").reset_index(drop=True)
     folds = {}
     inner = {}
-    splitter = GroupKFold(n_splits=n_splits, shuffle=True, random_state=seed)
+    splitter = GroupKFold(n_splits=n_splits, shuffle=shuffle, random_state=seed if shuffle else None)
     for fold, (train_indices, test_indices) in enumerate(splitter.split(ordered, groups=ordered["prompt_id"])):
         folds.update({prompt: fold for prompt in ordered.iloc[test_indices]["prompt_id"].unique()})
         outer_train = ordered.iloc[train_indices]
@@ -132,7 +132,7 @@ def build_protocol(data, source_sha256, *, seed=42, n_splits=5, inner_fraction=0
         "seed": seed,
         "n_splits": n_splits,
         "inner_fraction": inner_fraction,
-        "splitter": "GroupKFold(shuffle=True); GroupShuffleSplit inner validation",
+        "splitter": f"GroupKFold(shuffle={shuffle}); GroupShuffleSplit inner validation",
         "sklearn_version": sklearn_version,
         "source_sha256": source_sha256,
         "data_fingerprint": data_fingerprint(ordered),
@@ -182,9 +182,11 @@ def main():
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--output", type=Path, default=Path("protocol"))
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--no-shuffle", action="store_true", help="Match unshuffled GroupKFold notebooks")
     args = parser.parse_args()
     data = load_data(args.data)
-    protocol = build_protocol(data, hashlib.sha256(args.data.read_bytes()).hexdigest(), seed=args.seed)
+    protocol = build_protocol(data, hashlib.sha256(args.data.read_bytes()).hexdigest(), seed=args.seed,
+                              shuffle=not args.no_shuffle)
     save_protocol(protocol, args.output)
     print(f"Protocol {protocol.protocol_id}: {len(data)} rows, {protocol.metadata['n_prompts']} prompts")
     for fold in range(protocol.n_splits):

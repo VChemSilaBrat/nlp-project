@@ -1,0 +1,18 @@
+{
+  "previous": {
+    "log_loss": 1.8824882744287177,
+    "multiclass_brier": 0.7862201634831779,
+    "correct_rows": 938
+  },
+  "prototype": {
+    "log_loss": 1.7790930255502293,
+    "multiclass_brier": 0.7504393382454494,
+    "correct_rows": 995
+  },
+  "calibrated": {
+    "log_loss": 1.7790930255502293,
+    "multiclass_brier": 0.7504393382454494,
+    "correct_rows": 995
+  },
+  "prototype_max_difference": 0.0
+}
