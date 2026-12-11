@@ -4,12 +4,25 @@ Two completed Kaggle experiments compare TF-IDF, the team's stylometric CatBoost
 
 ## Reproduction
 
-The team's existing E4 analysis and transformation definitions are documented in [stylometry-and-analysis.md](stylometry-and-analysis.md), section 4, and implemented in `name_that_llm/robustness.py` and `name_that_llm/transforms.py`. This extension uses the independently executed CPU and T4 frozen runs; the original executed notebooks (`classical_frozen_robustness.ipynb`, `roberta_frozen_robustness.ipynb`) and generated ZIP files are retained locally rather than duplicating the team's experiment code in the repository. Obtain these exact local artifacts from the experiment author through authorized channels. The two ZIP files must each contain `oof.csv`; row-level inputs are not included here. The classical experiment uses the competition dataset; the encoder experiment additionally requires authorized fold-specific checkpoints and calibration. The aggregate audit JSON files document the run configuration.
+The team's existing E4 analysis and transformation definitions are documented in [stylometry-and-analysis.md](stylometry-and-analysis.md), section 4, and implemented in `name_that_llm/robustness.py` and `name_that_llm/transforms.py`. This extension uses the independently executed CPU and T4 frozen runs. The two reproduction modules below reuse the same team transformation, protocol, classical fitting and offline encoder inference code as the original notebooks. They are CLI ports of the completed notebooks, not newly executed GPU runs. The original ZIP files can alternatively be obtained through authorized channels. The two ZIP files must each contain `oof.csv`; row-level inputs are not included here. The classical experiment uses the competition dataset; the encoder experiment additionally requires authorized fold-specific checkpoints and calibration. The aggregate audit JSON files document the run configuration.
 
-From the repository root, with the two generated ZIP files available locally (NumPy, pandas, scikit-learn):
+From the repository root, obtain the original competition `train.csv` through Kaggle and place it in `data/train.csv`. Use a separate CPU environment for the recorded classical versions:
 
 ```bash
-python -m name_that_llm.compare_frozen_robustness --classical classical_robustness_results.zip --roberta roberta_robustness_results.zip --out results/robustness-comparison
+python -m pip install -r requirements-robustness-cpu.txt
+python -m name_that_llm.reproduce_classical_robustness --train data/train.csv --out outputs/classical_robustness
+```
+
+For the encoder use a CUDA environment (recorded T4 environment: torch 2.11.0+cu130, transformers 5.20.2, tokenizers 0.23.3, huggingface-hub 1.33.0, safetensors 0.8.0, numpy 2.1.3, pandas 2.3.3, pyarrow 23.0.1, scikit-learn 1.6.1). Obtain the authorized original fold-specific model bundle, including tokenizer and calibration, and place or mount it at `models/roberta-bundle`. See [kaggle-submission.md](kaggle-submission.md) for bundle preparation. The CLI validates the protocol and source runs and uses only the corresponding held-out fold's two models, with fp16 and batch size 16. The original run used Kaggle's preinstalled GPU environment; different runtimes may produce slightly different predictions.
+
+```bash
+python -m name_that_llm.reproduce_roberta_robustness --train data/train.csv --assets models/roberta-bundle --out outputs/roberta_robustness
+```
+
+Both commands create their respective ZIP in `outputs/`. Keep these archives local. Then, in either environment with NumPy, pandas and scikit-learn, run:
+
+```bash
+python -m name_that_llm.compare_frozen_robustness --classical outputs/classical_robustness_results.zip --roberta outputs/roberta_robustness_results.zip --out outputs/robustness-comparison
 ```
 
 The analysis verifies matching identifiers, folds, labels and protocol, valid probabilities, and prompt IDs where present (classical rows inherit the prompt grouping through matched IDs); calculates balanced accuracy and macro-F1; and averages aligned probabilities with fixed equal weights. The paired prompt-cluster bootstrap uses 10,000 resamples, recomputing class denominators. A two-sided cluster sign-flip test uses 100,000 draws on fixed class-weighted correctness contrasts, assuming exchangeable signs under the null. Holm correction covers all 48 pairwise differences in accuracy drops (four models, eight transformations). Positive `drop_a_minus_b_pp` means model A loses more accuracy than model B. The percentile intervals are individual, not multiplicity-adjusted.
@@ -22,4 +35,4 @@ Removing punctuation reduces BA by 2.59, 23.12, 14.52 and 16.41 percentage point
 
 ## Limitations
 
-This retrospective fixed-OOF analysis does not fully capture training variability or establish robustness on other datasets, natural paraphrases, or unseen model classes. Transformations may change meaning, syntax and tokenization simultaneously; effects are not proof of a unique causal mechanism. Markdown is rare in this dataset. No row-level predictions, raw texts or checkpoints are included in this commit. The original local notebooks require access to original competition data and, for RoBERTa, authorized model assets. Public sharing of competition code must also comply with Kaggle competition rules.
+This retrospective fixed-OOF analysis does not fully capture training variability or establish robustness on other datasets, natural paraphrases, or unseen model classes. Transformations may change meaning, syntax and tokenization simultaneously; effects are not proof of a unique causal mechanism. Markdown is rare in this dataset. No row-level predictions, raw texts or checkpoints are included in this commit. The reproduction commands require access to original competition data and, for RoBERTa, authorized model assets. Public sharing of competition code must also comply with Kaggle competition rules.

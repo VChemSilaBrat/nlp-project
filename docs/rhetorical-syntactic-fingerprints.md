@@ -16,7 +16,7 @@ python -m name_that_llm.linguistic.syntax --train data/train.csv --out outputs/s
 python -m name_that_llm.linguistic.followup outputs/syntactic_fingerprints outputs/fingerprint_followup
 ```
 
-The recorded syntax run used spaCy 3.8.16 and en_core_web_sm 3.8.0. These command-line modules preserve the experiment definitions from the original Kaggle notebooks. The input fingerprint is checked. Only aggregate tables and plots are tracked; local per-text features, text excerpts, audit candidates and OOF predictions must remain in ignored output directories. See [additional linguistic experiments](linguistic-experiments.md) for positional, diversity and semantic analyses.
+The recorded syntax run used spaCy 3.8.16 and en_core_web_sm 3.8.0. These command-line modules preserve the experiment definitions from the original Kaggle notebooks. The input fingerprint is checked. Aggregate tables and plots are tracked here; recorded syntactic OOF artifacts are in `results/syntax/`. Keep newly generated per-text features, text excerpts, audit candidates and OOF predictions in ignored output directories and follow competition rules for access and redistribution. See [additional linguistic experiments](linguistic-experiments.md) for positional, diversity and semantic analyses.
 
 ## Methods
 

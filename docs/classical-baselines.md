@@ -16,15 +16,15 @@ Kaggle Baseline 1.0: public score **0.366**, with combined TF-IDF (C=5) and a st
 
 ## Team evaluation
 
-From the repository root, with the shared environment active (install CatBoost separately if running style models):
+From the repository root, with the shared environment active:
 
 ```bash
-python -m pip install catboost
+python -m pip install -r requirements.txt
 python -m name_that_llm.classical_baselines --data data/train.csv --output outputs/classical_smoke --fold 0
 python -m name_that_llm.classical_baselines --data data/train.csv --output outputs/classical
 ```
 
-Use `--sparse-only` to run only the sparse models. The frozen protocol is not regenerated. For each outer fold, the fixed baselines use the outer-training portion (`train_full`). The combined tuned model selects C on the inner validation set, then refits on outer training. Ensemble weights are selected using inner validation predictions and applied to refitted outer models; they are not fixed at 0.7/0.3. The length-only control uses CatBoost on character and word counts. The style model uses 59 handcrafted features. The team-protocol out-of-fold predictions are unchanged with this feature set. Scores, predictions and per-fold choices are saved under the requested output directory. The team's evaluator computes pooled balanced accuracy, macro-F1 and group-bootstrap intervals. Output folders are intentionally excluded from Git; share predictions separately and commit summary results/documentation only after execution.
+Use `--sparse-only` to run only the sparse models. The frozen protocol is not regenerated. For each outer fold, the fixed baselines use the outer-training portion (`train_full`). The combined tuned model selects C on the inner validation set, then refits on outer training. Ensemble weights are selected using inner validation predictions and applied to refitted outer models; they are not fixed at 0.7/0.3. The length-only control uses CatBoost on character and word counts. The style model uses 59 handcrafted features. The team-protocol out-of-fold predictions are unchanged with this feature set. Scores, predictions and per-fold choices are saved under the requested output directory. The team's evaluator computes pooled balanced accuracy, macro-F1 and group-bootstrap intervals. New output folders are intentionally excluded from Git; keep generated predictions local and commit aggregate results/documentation only after execution.
 
 ## Team results
 
@@ -42,5 +42,5 @@ Protocol ID: `80f87eb441971756`. Pooled outer-fold predictions cover all 2,699 r
 
 Length-only is near chance (1/18). Character features outperform word features; the blend improves on the tuned sparse classifier by 3.56 percentage points. Bootstrap intervals describe fixed OOF predictions, not training-seed variability. Earlier exploratory work used all labeled examples, so this is not a completely untouched evaluation.
 
-See `classical-results/` for the summary, per-fold selections, and metric reports. Full OOF predictions are shared separately.
+See `classical-results/` for the summary, per-fold selections, and metric reports. Recorded OOF artifacts are present under `results/classical/`; generate replacements locally under `outputs/classical/`. Access and redistribution must comply with the competition rules.
 

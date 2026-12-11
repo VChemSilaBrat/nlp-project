@@ -13,3 +13,7 @@ python-dotenv==1.2.4
 rich==15.0.0
 # Kaggle 2.2.5 imports six without declaring it as a dependency.
 six==1.17.0
+
+# Classical stylometry and CPU experiment control.
+catboost
+threadpoolctl

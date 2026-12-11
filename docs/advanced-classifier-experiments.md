@@ -8,7 +8,7 @@ Run from the repository root. Obtain `train.csv` from the official Kaggle compet
 
 ```bash
 python -m pip install -r requirements-advanced.txt
-python -m spacy download en_core_web_sm
+python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 python -m name_that_llm.linguistic.syntax --train data/train.csv --out outputs/syntax
 python -m name_that_llm.linguistic.semantic --train data/train.csv --out outputs/semantic
 python -m name_that_llm.advanced.build_cache --train data/train.csv --syntax outputs/syntax/features.csv --semantic outputs/semantic/features.csv --out outputs/advanced-cache
