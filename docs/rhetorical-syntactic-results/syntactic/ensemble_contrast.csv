@@ -1,0 +1,2 @@
+comparison,delta_ba,ci_low,ci_high,p_permutation,n_prompts,bootstrap_draws,permutation_draws
+lexical_plus_syntax - lexical,0.018523489932885905,0.008513422818791945,0.028528461347253294,0.00042999570004299955,150,10000,100000
