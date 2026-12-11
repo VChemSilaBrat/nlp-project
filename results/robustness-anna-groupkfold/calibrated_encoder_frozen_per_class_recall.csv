@@ -1,0 +1,145 @@
+model_arm,transformation,mode,llm_class,original_recall,recall,delta_pp
+calibrated_encoder,No Markdown,Frozen,claude-fable-5,0.174496644295302,0.174496644295302,0.0
+calibrated_encoder,No Markdown,Frozen,claude-opus-4-6,0.5866666666666667,0.5866666666666667,0.0
+calibrated_encoder,No Markdown,Frozen,claude-opus-4-8,0.36,0.36,0.0
+calibrated_encoder,No Markdown,Frozen,claude-opus-5,0.6133333333333333,0.6133333333333333,0.0
+calibrated_encoder,No Markdown,Frozen,claude-sonnet-5,0.37333333333333335,0.37333333333333335,0.0
+calibrated_encoder,No Markdown,Frozen,gemini-3.1-pro-preview,0.7733333333333333,0.7733333333333333,0.0
+calibrated_encoder,No Markdown,Frozen,gemini-3.6-flash,0.30666666666666664,0.30666666666666664,0.0
+calibrated_encoder,No Markdown,Frozen,gemini-3.7-flash,0.36,0.36,0.0
+calibrated_encoder,No Markdown,Frozen,gemini-3.8-flash,0.28,0.28,0.0
+calibrated_encoder,No Markdown,Frozen,glm-5.3,0.15333333333333332,0.15333333333333332,0.0
+calibrated_encoder,No Markdown,Frozen,glm-5.3-flash,0.17333333333333334,0.17333333333333334,0.0
+calibrated_encoder,No Markdown,Frozen,gpt-5.5,0.2866666666666667,0.2866666666666667,0.0
+calibrated_encoder,No Markdown,Frozen,gpt-5.6-luna,0.4,0.4,0.0
+calibrated_encoder,No Markdown,Frozen,gpt-5.6-sol,0.13333333333333333,0.13333333333333333,0.0
+calibrated_encoder,No Markdown,Frozen,gpt-5.6-terra,0.21333333333333335,0.20666666666666667,-0.6666666666666682
+calibrated_encoder,No Markdown,Frozen,gpt-6-astra,0.7266666666666667,0.7266666666666667,0.0
+calibrated_encoder,No Markdown,Frozen,kimi-k3,0.24666666666666667,0.24666666666666667,0.0
+calibrated_encoder,No Markdown,Frozen,qwen3.8-max,0.47333333333333333,0.47333333333333333,0.0
+calibrated_encoder,Normalize typography,Frozen,claude-fable-5,0.174496644295302,0.1342281879194631,-4.026845637583892
+calibrated_encoder,Normalize typography,Frozen,claude-opus-4-6,0.5866666666666667,0.4266666666666667,-15.999999999999998
+calibrated_encoder,Normalize typography,Frozen,claude-opus-4-8,0.36,0.42,6.0
+calibrated_encoder,Normalize typography,Frozen,claude-opus-5,0.6133333333333333,0.5866666666666667,-2.6666666666666616
+calibrated_encoder,Normalize typography,Frozen,claude-sonnet-5,0.37333333333333335,0.32,-5.333333333333334
+calibrated_encoder,Normalize typography,Frozen,gemini-3.1-pro-preview,0.7733333333333333,0.7866666666666666,1.3333333333333308
+calibrated_encoder,Normalize typography,Frozen,gemini-3.6-flash,0.30666666666666664,0.30666666666666664,0.0
+calibrated_encoder,Normalize typography,Frozen,gemini-3.7-flash,0.36,0.29333333333333333,-6.666666666666665
+calibrated_encoder,Normalize typography,Frozen,gemini-3.8-flash,0.28,0.2733333333333333,-0.666666666666671
+calibrated_encoder,Normalize typography,Frozen,glm-5.3,0.15333333333333332,0.10666666666666667,-4.666666666666665
+calibrated_encoder,Normalize typography,Frozen,glm-5.3-flash,0.17333333333333334,0.22,4.666666666666666
+calibrated_encoder,Normalize typography,Frozen,gpt-5.5,0.2866666666666667,0.26666666666666666,-2.0000000000000018
+calibrated_encoder,Normalize typography,Frozen,gpt-5.6-luna,0.4,0.32,-8.000000000000002
+calibrated_encoder,Normalize typography,Frozen,gpt-5.6-sol,0.13333333333333333,0.09333333333333334,-3.9999999999999996
+calibrated_encoder,Normalize typography,Frozen,gpt-5.6-terra,0.21333333333333335,0.16,-5.333333333333334
+calibrated_encoder,Normalize typography,Frozen,gpt-6-astra,0.7266666666666667,0.7266666666666667,0.0
+calibrated_encoder,Normalize typography,Frozen,kimi-k3,0.24666666666666667,0.24666666666666667,0.0
+calibrated_encoder,Normalize typography,Frozen,qwen3.8-max,0.47333333333333333,0.4666666666666667,-0.6666666666666654
+calibrated_encoder,No em dash,Frozen,claude-fable-5,0.174496644295302,0.08053691275167785,-9.395973154362416
+calibrated_encoder,No em dash,Frozen,claude-opus-4-6,0.5866666666666667,0.31333333333333335,-27.333333333333332
+calibrated_encoder,No em dash,Frozen,claude-opus-4-8,0.36,0.44666666666666666,8.666666666666668
+calibrated_encoder,No em dash,Frozen,claude-opus-5,0.6133333333333333,0.5666666666666667,-4.666666666666663
+calibrated_encoder,No em dash,Frozen,claude-sonnet-5,0.37333333333333335,0.21333333333333335,-16.0
+calibrated_encoder,No em dash,Frozen,gemini-3.1-pro-preview,0.7733333333333333,0.7733333333333333,0.0
+calibrated_encoder,No em dash,Frozen,gemini-3.6-flash,0.30666666666666664,0.30666666666666664,0.0
+calibrated_encoder,No em dash,Frozen,gemini-3.7-flash,0.36,0.36,0.0
+calibrated_encoder,No em dash,Frozen,gemini-3.8-flash,0.28,0.28,0.0
+calibrated_encoder,No em dash,Frozen,glm-5.3,0.15333333333333332,0.08,-7.333333333333332
+calibrated_encoder,No em dash,Frozen,glm-5.3-flash,0.17333333333333334,0.14,-3.3333333333333326
+calibrated_encoder,No em dash,Frozen,gpt-5.5,0.2866666666666667,0.3,1.3333333333333308
+calibrated_encoder,No em dash,Frozen,gpt-5.6-luna,0.4,0.30666666666666664,-9.333333333333337
+calibrated_encoder,No em dash,Frozen,gpt-5.6-sol,0.13333333333333333,0.13333333333333333,0.0
+calibrated_encoder,No em dash,Frozen,gpt-5.6-terra,0.21333333333333335,0.26,4.666666666666666
+calibrated_encoder,No em dash,Frozen,gpt-6-astra,0.7266666666666667,0.74,1.3333333333333308
+calibrated_encoder,No em dash,Frozen,kimi-k3,0.24666666666666667,0.16,-8.666666666666668
+calibrated_encoder,No em dash,Frozen,qwen3.8-max,0.47333333333333333,0.48,0.6666666666666654
+calibrated_encoder,Normalized apostrophes,Frozen,claude-fable-5,0.174496644295302,0.174496644295302,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,claude-opus-4-6,0.5866666666666667,0.5866666666666667,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,claude-opus-4-8,0.36,0.36,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,claude-opus-5,0.6133333333333333,0.6133333333333333,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,claude-sonnet-5,0.37333333333333335,0.37333333333333335,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,gemini-3.1-pro-preview,0.7733333333333333,0.7866666666666666,1.3333333333333308
+calibrated_encoder,Normalized apostrophes,Frozen,gemini-3.6-flash,0.30666666666666664,0.30666666666666664,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,gemini-3.7-flash,0.36,0.29333333333333333,-6.666666666666665
+calibrated_encoder,Normalized apostrophes,Frozen,gemini-3.8-flash,0.28,0.28,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,glm-5.3,0.15333333333333332,0.15333333333333332,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,glm-5.3-flash,0.17333333333333334,0.17333333333333334,0.0
+calibrated_encoder,Normalized apostrophes,Frozen,gpt-5.5,0.2866666666666667,0.26,-2.666666666666667
+calibrated_encoder,Normalized apostrophes,Frozen,gpt-5.6-luna,0.4,0.36,-4.0000000000000036
+calibrated_encoder,Normalized apostrophes,Frozen,gpt-5.6-sol,0.13333333333333333,0.1,-3.3333333333333326
+calibrated_encoder,Normalized apostrophes,Frozen,gpt-5.6-terra,0.21333333333333335,0.16,-5.333333333333334
+calibrated_encoder,Normalized apostrophes,Frozen,gpt-6-astra,0.7266666666666667,0.7133333333333334,-1.3333333333333308
+calibrated_encoder,Normalized apostrophes,Frozen,kimi-k3,0.24666666666666667,0.26666666666666666,1.9999999999999991
+calibrated_encoder,Normalized apostrophes,Frozen,qwen3.8-max,0.47333333333333333,0.4666666666666667,-0.6666666666666654
+calibrated_encoder,Lowercase,Frozen,claude-fable-5,0.174496644295302,0.1476510067114094,-2.6845637583892605
+calibrated_encoder,Lowercase,Frozen,claude-opus-4-6,0.5866666666666667,0.5533333333333333,-3.3333333333333326
+calibrated_encoder,Lowercase,Frozen,claude-opus-4-8,0.36,0.38666666666666666,2.666666666666667
+calibrated_encoder,Lowercase,Frozen,claude-opus-5,0.6133333333333333,0.6733333333333333,6.000000000000005
+calibrated_encoder,Lowercase,Frozen,claude-sonnet-5,0.37333333333333335,0.37333333333333335,0.0
+calibrated_encoder,Lowercase,Frozen,gemini-3.1-pro-preview,0.7733333333333333,0.7866666666666666,1.3333333333333308
+calibrated_encoder,Lowercase,Frozen,gemini-3.6-flash,0.30666666666666664,0.29333333333333333,-1.3333333333333308
+calibrated_encoder,Lowercase,Frozen,gemini-3.7-flash,0.36,0.30666666666666664,-5.333333333333334
+calibrated_encoder,Lowercase,Frozen,gemini-3.8-flash,0.28,0.34,6.0
+calibrated_encoder,Lowercase,Frozen,glm-5.3,0.15333333333333332,0.20666666666666667,5.333333333333334
+calibrated_encoder,Lowercase,Frozen,glm-5.3-flash,0.17333333333333334,0.15333333333333332,-2.0000000000000018
+calibrated_encoder,Lowercase,Frozen,gpt-5.5,0.2866666666666667,0.32666666666666666,3.9999999999999982
+calibrated_encoder,Lowercase,Frozen,gpt-5.6-luna,0.4,0.32,-8.000000000000002
+calibrated_encoder,Lowercase,Frozen,gpt-5.6-sol,0.13333333333333333,0.18,4.666666666666666
+calibrated_encoder,Lowercase,Frozen,gpt-5.6-terra,0.21333333333333335,0.19333333333333333,-2.0000000000000018
+calibrated_encoder,Lowercase,Frozen,gpt-6-astra,0.7266666666666667,0.7133333333333334,-1.3333333333333308
+calibrated_encoder,Lowercase,Frozen,kimi-k3,0.24666666666666667,0.3,5.333333333333331
+calibrated_encoder,Lowercase,Frozen,qwen3.8-max,0.47333333333333333,0.46,-1.3333333333333308
+calibrated_encoder,No punctuation,Frozen,claude-fable-5,0.174496644295302,0.0,-17.449664429530202
+calibrated_encoder,No punctuation,Frozen,claude-opus-4-6,0.5866666666666667,0.25333333333333335,-33.33333333333333
+calibrated_encoder,No punctuation,Frozen,claude-opus-4-8,0.36,0.07333333333333333,-28.666666666666664
+calibrated_encoder,No punctuation,Frozen,claude-opus-5,0.6133333333333333,0.36666666666666664,-24.666666666666664
+calibrated_encoder,No punctuation,Frozen,claude-sonnet-5,0.37333333333333335,0.06666666666666667,-30.66666666666667
+calibrated_encoder,No punctuation,Frozen,gemini-3.1-pro-preview,0.7733333333333333,0.68,-9.333333333333327
+calibrated_encoder,No punctuation,Frozen,gemini-3.6-flash,0.30666666666666664,0.20666666666666667,-9.999999999999998
+calibrated_encoder,No punctuation,Frozen,gemini-3.7-flash,0.36,0.24,-12.0
+calibrated_encoder,No punctuation,Frozen,gemini-3.8-flash,0.28,0.46,18.0
+calibrated_encoder,No punctuation,Frozen,glm-5.3,0.15333333333333332,0.013333333333333334,-13.999999999999998
+calibrated_encoder,No punctuation,Frozen,glm-5.3-flash,0.17333333333333334,0.02,-15.333333333333336
+calibrated_encoder,No punctuation,Frozen,gpt-5.5,0.2866666666666667,0.19333333333333333,-9.333333333333336
+calibrated_encoder,No punctuation,Frozen,gpt-5.6-luna,0.4,0.013333333333333334,-38.66666666666667
+calibrated_encoder,No punctuation,Frozen,gpt-5.6-sol,0.13333333333333333,0.013333333333333334,-12.0
+calibrated_encoder,No punctuation,Frozen,gpt-5.6-terra,0.21333333333333335,0.013333333333333334,-20.0
+calibrated_encoder,No punctuation,Frozen,gpt-6-astra,0.7266666666666667,0.37333333333333335,-35.333333333333336
+calibrated_encoder,No punctuation,Frozen,kimi-k3,0.24666666666666667,0.28,3.3333333333333353
+calibrated_encoder,No punctuation,Frozen,qwen3.8-max,0.47333333333333333,0.7066666666666667,23.333333333333332
+calibrated_encoder,No stopwords,Frozen,claude-fable-5,0.174496644295302,0.006711409395973154,-16.778523489932887
+calibrated_encoder,No stopwords,Frozen,claude-opus-4-6,0.5866666666666667,0.13333333333333333,-45.333333333333336
+calibrated_encoder,No stopwords,Frozen,claude-opus-4-8,0.36,0.03333333333333333,-32.666666666666664
+calibrated_encoder,No stopwords,Frozen,claude-opus-5,0.6133333333333333,0.11333333333333333,-49.99999999999999
+calibrated_encoder,No stopwords,Frozen,claude-sonnet-5,0.37333333333333335,0.38,0.6666666666666654
+calibrated_encoder,No stopwords,Frozen,gemini-3.1-pro-preview,0.7733333333333333,0.02666666666666667,-74.66666666666667
+calibrated_encoder,No stopwords,Frozen,gemini-3.6-flash,0.30666666666666664,0.02,-28.666666666666664
+calibrated_encoder,No stopwords,Frozen,gemini-3.7-flash,0.36,0.0,-36.0
+calibrated_encoder,No stopwords,Frozen,gemini-3.8-flash,0.28,0.76,48.0
+calibrated_encoder,No stopwords,Frozen,glm-5.3,0.15333333333333332,0.013333333333333334,-13.999999999999998
+calibrated_encoder,No stopwords,Frozen,glm-5.3-flash,0.17333333333333334,0.02,-15.333333333333336
+calibrated_encoder,No stopwords,Frozen,gpt-5.5,0.2866666666666667,0.35333333333333333,6.666666666666665
+calibrated_encoder,No stopwords,Frozen,gpt-5.6-luna,0.4,0.0,-40.0
+calibrated_encoder,No stopwords,Frozen,gpt-5.6-sol,0.13333333333333333,0.04,-9.333333333333332
+calibrated_encoder,No stopwords,Frozen,gpt-5.6-terra,0.21333333333333335,0.0,-21.333333333333336
+calibrated_encoder,No stopwords,Frozen,gpt-6-astra,0.7266666666666667,0.0,-72.66666666666667
+calibrated_encoder,No stopwords,Frozen,kimi-k3,0.24666666666666667,0.4666666666666667,22.0
+calibrated_encoder,No stopwords,Frozen,qwen3.8-max,0.47333333333333333,0.7933333333333333,32.0
+calibrated_encoder,Combined normalization,Frozen,claude-fable-5,0.174496644295302,0.0,-17.449664429530202
+calibrated_encoder,Combined normalization,Frozen,claude-opus-4-6,0.5866666666666667,0.23333333333333334,-35.333333333333336
+calibrated_encoder,Combined normalization,Frozen,claude-opus-4-8,0.36,0.04,-32.0
+calibrated_encoder,Combined normalization,Frozen,claude-opus-5,0.6133333333333333,0.37333333333333335,-23.999999999999993
+calibrated_encoder,Combined normalization,Frozen,claude-sonnet-5,0.37333333333333335,0.14,-23.333333333333332
+calibrated_encoder,Combined normalization,Frozen,gemini-3.1-pro-preview,0.7733333333333333,0.5533333333333333,-21.999999999999996
+calibrated_encoder,Combined normalization,Frozen,gemini-3.6-flash,0.30666666666666664,0.1,-20.666666666666664
+calibrated_encoder,Combined normalization,Frozen,gemini-3.7-flash,0.36,0.13333333333333333,-22.666666666666664
+calibrated_encoder,Combined normalization,Frozen,gemini-3.8-flash,0.28,0.74,46.0
+calibrated_encoder,Combined normalization,Frozen,glm-5.3,0.15333333333333332,0.0,-15.333333333333332
+calibrated_encoder,Combined normalization,Frozen,glm-5.3-flash,0.17333333333333334,0.0,-17.333333333333336
+calibrated_encoder,Combined normalization,Frozen,gpt-5.5,0.2866666666666667,0.2,-8.666666666666668
+calibrated_encoder,Combined normalization,Frozen,gpt-5.6-luna,0.4,0.0,-40.0
+calibrated_encoder,Combined normalization,Frozen,gpt-5.6-sol,0.13333333333333333,0.013333333333333334,-12.0
+calibrated_encoder,Combined normalization,Frozen,gpt-5.6-terra,0.21333333333333335,0.0,-21.333333333333336
+calibrated_encoder,Combined normalization,Frozen,gpt-6-astra,0.7266666666666667,0.16666666666666666,-56.00000000000001
+calibrated_encoder,Combined normalization,Frozen,kimi-k3,0.24666666666666667,0.4,15.333333333333336
+calibrated_encoder,Combined normalization,Frozen,qwen3.8-max,0.47333333333333333,0.7066666666666667,23.333333333333332
