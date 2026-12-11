@@ -1,0 +1,18 @@
+{
+  "protocol_id": "80f87eb441971756",
+  "models": [
+    "style_vova"
+  ],
+  "perturbations": [
+    "No Markdown",
+    "Normalize typography",
+    "No em dash",
+    "Normalized apostrophes",
+    "Lowercase",
+    "No punctuation",
+    "No stopwords",
+    "Combined normalization"
+  ],
+  "C_by_fold": null,
+  "alpha_by_fold": null
+}

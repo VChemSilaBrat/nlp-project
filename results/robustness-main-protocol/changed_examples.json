@@ -1,0 +1,110 @@
+[
+  {
+    "model_arm": "style_vova",
+    "transformation": "Normalize typography",
+    "mode": "Frozen",
+    "id": "0267628c9cfd",
+    "prompt_id": "p013",
+    "y_true": "claude-opus-4-6",
+    "pred_original": "claude-opus-4-6",
+    "pred_transformed": "gemini-3.6-flash",
+    "original_snippet": "The camera eye evolved independently in vertebrates and octopuses because the physics of vision imposes narrow engineering constraints, making certain optical solutions virtually inevitable. Both lineages faced identical challenges: focusing light onto a photo...",
+    "transformed_snippet": "The camera eye evolved independently in vertebrates and octopuses because the physics of vision imposes narrow engineering constraints, making certain optical solutions virtually inevitable. Both lineages faced identical challenges: focusing light onto a photo..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "Normalize typography",
+    "mode": "Frozen",
+    "id": "03293c742476",
+    "prompt_id": "p131",
+    "y_true": "gemini-3.8-flash",
+    "pred_original": "gemini-3.8-flash",
+    "pred_transformed": "gemini-3.6-flash",
+    "original_snippet": "Constructing a Dyson sphere represents a civilization’s triumphant ascension from planetary fragility to cosmic immortality, fundamentally reshaping their destiny across an artificial firmament. By harnessing the totality of their captive star, these cosmic ar...",
+    "transformed_snippet": "Constructing a Dyson sphere represents a civilization's triumphant ascension from planetary fragility to cosmic immortality, fundamentally reshaping their destiny across an artificial firmament. By harnessing the totality of their captive star, these cosmic ar..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "Normalize typography",
+    "mode": "Frozen",
+    "id": "0487bc7d2e28",
+    "prompt_id": "p118",
+    "y_true": "claude-opus-5",
+    "pred_original": "claude-opus-5",
+    "pred_transformed": "claude-opus-4-8",
+    "original_snippet": "Searle's thought experiment stages a man in a room manipulating Chinese characters by rulebook alone, producing answers indistinguishable from a native speaker's while understanding nothing — the point being that syntax, however elaborate, never yields semanti...",
+    "transformed_snippet": "Searle's thought experiment stages a man in a room manipulating Chinese characters by rulebook alone, producing answers indistinguishable from a native speaker's while understanding nothing - the point being that syntax, however elaborate, never yields semanti..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No punctuation",
+    "mode": "Frozen",
+    "id": "009319596f10",
+    "prompt_id": "p073",
+    "y_true": "gpt-5.6-terra",
+    "pred_original": "gpt-5.6-terra",
+    "pred_transformed": "gemini-3.7-flash",
+    "original_snippet": "Data science communities matter because they turn a fast-moving, technically demanding field into a shared practice rather than a solitary race to keep up. Through meetups, forums, open-source projects, study groups, conferences, and informal peer networks, pr...",
+    "transformed_snippet": "Data science communities matter because they turn a fast moving  technically demanding field into a shared practice rather than a solitary race to keep up  Through meetups  forums  open source projects  study groups  conferences  and informal peer networks  pr..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No punctuation",
+    "mode": "Frozen",
+    "id": "010967f56aaf",
+    "prompt_id": "p090",
+    "y_true": "gemini-3.8-flash",
+    "pred_original": "gemini-3.8-flash",
+    "pred_transformed": "gemini-3.6-flash",
+    "original_snippet": "Beneath a ferocious sky warped by monstrous gravity, the neutron star’s crust endures unimaginable torment. Here, atomic lattices violently collapse, fusing electrons and protons into an incomprehensibly dense nuclear fluid where a thimbleful outweighs mountai...",
+    "transformed_snippet": "Beneath a ferocious sky warped by monstrous gravity  the neutron star s crust endures unimaginable torment  Here  atomic lattices violently collapse  fusing electrons and protons into an incomprehensibly dense nuclear fluid where a thimbleful outweighs mountai..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No punctuation",
+    "mode": "Frozen",
+    "id": "010b4f492abc",
+    "prompt_id": "p036",
+    "y_true": "claude-opus-4-6",
+    "pred_original": "claude-opus-4-6",
+    "pred_transformed": "gemini-3.6-flash",
+    "original_snippet": "The Banach-Tarski paradox reveals that a solid sphere can be decomposed into a finite number of non-measurable, infinitely scattered pieces—just five suffice—which, using only rigid rotations and translations, reassemble into two perfect copies of the original...",
+    "transformed_snippet": "The Banach Tarski paradox reveals that a solid sphere can be decomposed into a finite number of non measurable  infinitely scattered pieces just five suffice which  using only rigid rotations and translations  reassemble into two perfect copies of the original..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No stopwords",
+    "mode": "Frozen",
+    "id": "009319596f10",
+    "prompt_id": "p073",
+    "y_true": "gpt-5.6-terra",
+    "pred_original": "gpt-5.6-terra",
+    "pred_transformed": "gemini-3.7-flash",
+    "original_snippet": "Data science communities matter because they turn a fast-moving, technically demanding field into a shared practice rather than a solitary race to keep up. Through meetups, forums, open-source projects, study groups, conferences, and informal peer networks, pr...",
+    "transformed_snippet": "Data science communities matter   turn  fast-moving, technically demanding field   shared practice    solitary race   .  meetups, forums, open-source projects, study groups, conferences,  informal peer networks, practitioners exchange methods, critique assumpt..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No stopwords",
+    "mode": "Frozen",
+    "id": "00f73c3a3937",
+    "prompt_id": "p065",
+    "y_true": "gemini-3.1-pro-preview",
+    "pred_original": "gemini-3.1-pro-preview",
+    "pred_transformed": "gemini-3.8-flash",
+    "original_snippet": "We navigate the modern world with an unearned arrogance, assuming we deeply comprehend the machinery of our daily lives. Because we can effortlessly zip a coat, flush a toilet, or ride a bicycle, we confuse mere familiarity with genuine knowledge. This cogniti...",
+    "transformed_snippet": " navigate  modern world   unearned arrogance, assuming  deeply comprehend  machinery   daily lives.    effortlessly zip  coat, flush  toilet,  ride  bicycle,  confuse mere familiarity  genuine knowledge.  cognitive blind spot   illusion  explanatory depth.  ta..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No stopwords",
+    "mode": "Frozen",
+    "id": "010b4f492abc",
+    "prompt_id": "p036",
+    "y_true": "claude-opus-4-6",
+    "pred_original": "claude-opus-4-6",
+    "pred_transformed": "claude-sonnet-5",
+    "original_snippet": "The Banach-Tarski paradox reveals that a solid sphere can be decomposed into a finite number of non-measurable, infinitely scattered pieces—just five suffice—which, using only rigid rotations and translations, reassemble into two perfect copies of the original...",
+    "transformed_snippet": " Banach-Tarski paradox reveals   solid sphere   decomposed   finite number  non-measurable, infinitely scattered pieces—just  suffice—, using  rigid rotations  translations, reassemble   perfect copies   original sphere,  identical  size.  defies physical intu..."
+  }
+]

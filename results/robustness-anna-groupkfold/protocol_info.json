@@ -1,0 +1,32 @@
+{
+  "protocol_id": "27814285d5038e03",
+  "models": [
+    "style_vova",
+    "tfidf_tuned",
+    "ensemble_vova"
+  ],
+  "perturbations": [
+    "No Markdown",
+    "Normalize typography",
+    "No em dash",
+    "Normalized apostrophes",
+    "Lowercase",
+    "No punctuation",
+    "No stopwords",
+    "Combined normalization"
+  ],
+  "C_by_fold": {
+    "0": 50.0,
+    "1": 50.0,
+    "2": 5.0,
+    "3": 50.0,
+    "4": 50.0
+  },
+  "alpha_by_fold": {
+    "0": 0.15000000000000002,
+    "1": 0.45,
+    "2": 0.65,
+    "3": 0.55,
+    "4": 0.55
+  }
+}

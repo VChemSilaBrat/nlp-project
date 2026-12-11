@@ -1,0 +1,110 @@
+[
+  {
+    "model_arm": "style_vova",
+    "transformation": "Normalize typography",
+    "mode": "Frozen",
+    "id": "014fcc7128fb",
+    "prompt_id": "p106",
+    "y_true": "gpt-5.6-terra",
+    "pred_original": "gpt-5.6-terra",
+    "pred_transformed": "gpt-5.5",
+    "original_snippet": "Each time an adult wrestles with a new idea, practices a skill, or revisits a memory with fresh understanding, the brain responds physically: synapses strengthen, weaken, branch, and reorganize. This living architecture is not fixed by age; it remains a worksh...",
+    "transformed_snippet": "Each time an adult wrestles with a new idea, practices a skill, or revisits a memory with fresh understanding, the brain responds physically: synapses strengthen, weaken, branch, and reorganize. This living architecture is not fixed by age; it remains a worksh..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "Normalize typography",
+    "mode": "Frozen",
+    "id": "0267628c9cfd",
+    "prompt_id": "p013",
+    "y_true": "claude-opus-4-6",
+    "pred_original": "claude-opus-4-6",
+    "pred_transformed": "gemini-3.7-flash",
+    "original_snippet": "The camera eye evolved independently in vertebrates and octopuses because the physics of vision imposes narrow engineering constraints, making certain optical solutions virtually inevitable. Both lineages faced identical challenges: focusing light onto a photo...",
+    "transformed_snippet": "The camera eye evolved independently in vertebrates and octopuses because the physics of vision imposes narrow engineering constraints, making certain optical solutions virtually inevitable. Both lineages faced identical challenges: focusing light onto a photo..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "Normalize typography",
+    "mode": "Frozen",
+    "id": "03293c742476",
+    "prompt_id": "p131",
+    "y_true": "gemini-3.8-flash",
+    "pred_original": "gemini-3.8-flash",
+    "pred_transformed": "gemini-3.6-flash",
+    "original_snippet": "Constructing a Dyson sphere represents a civilization’s triumphant ascension from planetary fragility to cosmic immortality, fundamentally reshaping their destiny across an artificial firmament. By harnessing the totality of their captive star, these cosmic ar...",
+    "transformed_snippet": "Constructing a Dyson sphere represents a civilization's triumphant ascension from planetary fragility to cosmic immortality, fundamentally reshaping their destiny across an artificial firmament. By harnessing the totality of their captive star, these cosmic ar..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No punctuation",
+    "mode": "Frozen",
+    "id": "010967f56aaf",
+    "prompt_id": "p090",
+    "y_true": "gemini-3.8-flash",
+    "pred_original": "gemini-3.8-flash",
+    "pred_transformed": "gemini-3.6-flash",
+    "original_snippet": "Beneath a ferocious sky warped by monstrous gravity, the neutron star’s crust endures unimaginable torment. Here, atomic lattices violently collapse, fusing electrons and protons into an incomprehensibly dense nuclear fluid where a thimbleful outweighs mountai...",
+    "transformed_snippet": "Beneath a ferocious sky warped by monstrous gravity  the neutron star s crust endures unimaginable torment  Here  atomic lattices violently collapse  fusing electrons and protons into an incomprehensibly dense nuclear fluid where a thimbleful outweighs mountai..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No punctuation",
+    "mode": "Frozen",
+    "id": "010b4f492abc",
+    "prompt_id": "p036",
+    "y_true": "claude-opus-4-6",
+    "pred_original": "claude-opus-4-6",
+    "pred_transformed": "gemini-3.6-flash",
+    "original_snippet": "The Banach-Tarski paradox reveals that a solid sphere can be decomposed into a finite number of non-measurable, infinitely scattered pieces—just five suffice—which, using only rigid rotations and translations, reassemble into two perfect copies of the original...",
+    "transformed_snippet": "The Banach Tarski paradox reveals that a solid sphere can be decomposed into a finite number of non measurable  infinitely scattered pieces just five suffice which  using only rigid rotations and translations  reassemble into two perfect copies of the original..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No punctuation",
+    "mode": "Frozen",
+    "id": "013e6e0913db",
+    "prompt_id": "p011",
+    "y_true": "gemini-3.1-pro-preview",
+    "pred_original": "gemini-3.1-pro-preview",
+    "pred_transformed": "gemini-3.6-flash",
+    "original_snippet": "Imagine a finite box expanding into a thousand new dimensions. The walls vanish, throwing every neighbor you once touched galaxies away. As volume explodes, the center hollows into an empty shell. In this vast mathematical abyss, data turns profoundly sparse, ...",
+    "transformed_snippet": "Imagine a finite box expanding into a thousand new dimensions  The walls vanish  throwing every neighbor you once touched galaxies away  As volume explodes  the center hollows into an empty shell  In this vast mathematical abyss  data turns profoundly sparse  ..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No stopwords",
+    "mode": "Frozen",
+    "id": "00f73c3a3937",
+    "prompt_id": "p065",
+    "y_true": "gemini-3.1-pro-preview",
+    "pred_original": "gemini-3.1-pro-preview",
+    "pred_transformed": "gemini-3.7-flash",
+    "original_snippet": "We navigate the modern world with an unearned arrogance, assuming we deeply comprehend the machinery of our daily lives. Because we can effortlessly zip a coat, flush a toilet, or ride a bicycle, we confuse mere familiarity with genuine knowledge. This cogniti...",
+    "transformed_snippet": " navigate  modern world   unearned arrogance, assuming  deeply comprehend  machinery   daily lives.    effortlessly zip  coat, flush  toilet,  ride  bicycle,  confuse mere familiarity  genuine knowledge.  cognitive blind spot   illusion  explanatory depth.  ta..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No stopwords",
+    "mode": "Frozen",
+    "id": "010967f56aaf",
+    "prompt_id": "p090",
+    "y_true": "gemini-3.8-flash",
+    "pred_original": "gemini-3.8-flash",
+    "pred_transformed": "gemini-3.7-flash",
+    "original_snippet": "Beneath a ferocious sky warped by monstrous gravity, the neutron star’s crust endures unimaginable torment. Here, atomic lattices violently collapse, fusing electrons and protons into an incomprehensibly dense nuclear fluid where a thimbleful outweighs mountai...",
+    "transformed_snippet": "Beneath  ferocious sky warped  monstrous gravity,  neutron star’s crust endures unimaginable torment. , atomic lattices violently collapse, fusing electrons  protons   incomprehensibly dense nuclear fluid   thimbleful outweighs mountains. Spacetime bends savag..."
+  },
+  {
+    "model_arm": "style_vova",
+    "transformation": "No stopwords",
+    "mode": "Frozen",
+    "id": "010b4f492abc",
+    "prompt_id": "p036",
+    "y_true": "claude-opus-4-6",
+    "pred_original": "claude-opus-4-6",
+    "pred_transformed": "claude-sonnet-5",
+    "original_snippet": "The Banach-Tarski paradox reveals that a solid sphere can be decomposed into a finite number of non-measurable, infinitely scattered pieces—just five suffice—which, using only rigid rotations and translations, reassemble into two perfect copies of the original...",
+    "transformed_snippet": " Banach-Tarski paradox reveals   solid sphere   decomposed   finite number  non-measurable, infinitely scattered pieces—just  suffice—, using  rigid rotations  translations, reassemble   perfect copies   original sphere,  identical  size.  defies physical intu..."
+  }
+]
