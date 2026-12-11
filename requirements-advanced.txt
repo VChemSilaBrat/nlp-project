@@ -1,0 +1,5 @@
+-r requirements-linguistic.txt
+
+# Additional direct dependencies for numeric and neural experiments.
+scipy
+torch
