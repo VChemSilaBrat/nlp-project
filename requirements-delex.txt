@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# Additional dependencies for delexicalized TF-IDF.
+spacy>=3.8,<3.9
+scipy==1.18.1
+threadpoolctl
