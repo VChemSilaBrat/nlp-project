@@ -1,0 +1,22 @@
+{
+  "protocol_id": "27814285d5038e03",
+  "data_fingerprint": "1f250cfc910d338657232fae1f1ac1b70a090be1d1a393883146110c11ba47ad",
+  "n_rows": 2699,
+  "n_prompts": 150,
+  "n_classes": 18,
+  "seed": 42,
+  "n_boot": 10000,
+  "n_perm": 100000,
+  "paths": {
+    "T": "stylometry-anna-groupkfold/tfidf_tuned/oof.csv",
+    "S": "stylometry-anna-groupkfold/style_vova_catboost/oof.csv",
+    "R": "calibrated-encoder/oof.csv",
+    "D": "team-delex-integration/lex_delex_oof.csv",
+    "TS_existing": "stylometry-anna-groupkfold/late_fusion_tfidf_style_vova/oof.csv",
+    "TSR_existing": "stylometry-anna-groupkfold/blend_encoder_50_50_late_vova/oof.csv",
+    "DS_existing": "team-delex-integration/late_delex_oof.csv",
+    "DSR_existing": "team-delex-integration/team50_delex_oof.csv",
+    "T_refit": "team-delex-integration/lexical_refit_oof.csv"
+  },
+  "refit_max_probability_difference": 3.88278298402156e-12
+}

@@ -1,0 +1,22 @@
+{
+  "protocol_id": "27814285d5038e03",
+  "data_fingerprint": "1f250cfc910d338657232fae1f1ac1b70a090be1d1a393883146110c11ba47ad",
+  "n_rows": 2699,
+  "n_prompts": 150,
+  "n_predictions": 48582,
+  "mode": "Frozen",
+  "versions": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "catboost": "1.2.10",
+    "scipy": "1.16.3"
+  },
+  "C_by_fold": {
+    "0": 50.0,
+    "1": 50.0,
+    "2": 5.0,
+    "3": 50.0,
+    "4": 50.0
+  }
+}

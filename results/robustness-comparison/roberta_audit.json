@@ -1,0 +1,106 @@
+{
+  "protocol_id": "27814285d5038e03",
+  "data_fingerprint": "1f250cfc910d338657232fae1f1ac1b70a090be1d1a393883146110c11ba47ad",
+  "bundle_id": "5bdfa0908cea3228",
+  "reference_original_ba": 0.3685831469052946,
+  "reference_original_macro_f1": 0.35467612304031443,
+  "observed_original_ba": 0.36710166542381306,
+  "observed_original_macro_f1": 0.3530104826891254,
+  "audits": [
+    {
+      "device": "cuda:0",
+      "precision": "fp16",
+      "rows": 4860,
+      "models": 2,
+      "bundle_id": "5bdfa0908cea3228",
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "transformers": "5.20.2",
+        "tokenizers": "0.23.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "pyarrow": "23.0.1"
+      },
+      "gpu": "Tesla T4",
+      "elapsed_seconds": 43.233882225
+    },
+    {
+      "device": "cuda:0",
+      "precision": "fp16",
+      "rows": 4860,
+      "models": 2,
+      "bundle_id": "5bdfa0908cea3228",
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "transformers": "5.20.2",
+        "tokenizers": "0.23.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "pyarrow": "23.0.1"
+      },
+      "gpu": "Tesla T4",
+      "elapsed_seconds": 49.857621811
+    },
+    {
+      "device": "cuda:0",
+      "precision": "fp16",
+      "rows": 4860,
+      "models": 2,
+      "bundle_id": "5bdfa0908cea3228",
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "transformers": "5.20.2",
+        "tokenizers": "0.23.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "pyarrow": "23.0.1"
+      },
+      "gpu": "Tesla T4",
+      "elapsed_seconds": 49.088545925000005
+    },
+    {
+      "device": "cuda:0",
+      "precision": "fp16",
+      "rows": 4860,
+      "models": 2,
+      "bundle_id": "5bdfa0908cea3228",
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "transformers": "5.20.2",
+        "tokenizers": "0.23.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "pyarrow": "23.0.1"
+      },
+      "gpu": "Tesla T4",
+      "elapsed_seconds": 49.52756075499997
+    },
+    {
+      "device": "cuda:0",
+      "precision": "fp16",
+      "rows": 4851,
+      "models": 2,
+      "bundle_id": "5bdfa0908cea3228",
+      "packages": {
+        "torch": "2.11.0+cu130",
+        "transformers": "5.20.2",
+        "tokenizers": "0.23.3",
+        "huggingface-hub": "1.33.0",
+        "safetensors": "0.8.0",
+        "numpy": "2.1.3",
+        "pandas": "2.3.3",
+        "pyarrow": "23.0.1"
+      },
+      "gpu": "Tesla T4",
+      "elapsed_seconds": 49.56112393000001
+    }
+  ]
+}
