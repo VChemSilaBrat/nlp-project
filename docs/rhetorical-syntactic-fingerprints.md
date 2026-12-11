@@ -6,15 +6,17 @@ Can rhetorical patterns and grammatical structure help identify the source LLM i
 
 ## Reproduction
 
-Run `notebooks/llm_rhetorical_fingerprints.ipynb` and `notebooks/llm_syntactic_fingerprints.ipynb` in Kaggle with the competition dataset attached, or locally with `LLM_TRAIN_CSV` pointing to the training CSV (defaults to `train.csv`). Use Python with numpy, pandas, matplotlib, scipy, statsmodels, scikit-learn, catboost, spaCy and Jupyter/IPython installed. The recorded syntax run used spaCy 3.8.16 and `en_core_web_sm` 3.8.0. Install the compatible parser before an offline run; the notebook attempts to download it if missing. The original experiment settings are retained; only local paths and explanatory text were adapted for the repository. Notebook outputs are cleared. Full model training was not rerun during packaging.
-
-Optional post-hoc analysis, from the repository root after running the syntax notebook:
+Run from the repository root, using the original competition training CSV (not committed):
 
 ```bash
-python notebooks/fingerprint_followup.py outputs/syntactic_fingerprints outputs/fingerprint_followup
+python -m pip install -r requirements-linguistic.txt
+python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+python -m name_that_llm.linguistic.rhetoric --train data/train.csv --out outputs/rhetorical_eda
+python -m name_that_llm.linguistic.syntax --train data/train.csv --out outputs/syntactic_fingerprints
+python -m name_that_llm.linguistic.followup outputs/syntactic_fingerprints outputs/fingerprint_followup
 ```
 
-In Kaggle replace the first path with `/kaggle/working/syntactic_fingerprints`. Only aggregate tables and plots are tracked here; per-text features, text excerpts, audit candidates and OOF predictions are generated locally and should not be committed.
+The recorded syntax run used spaCy 3.8.16 and en_core_web_sm 3.8.0. These command-line modules preserve the experiment definitions from the original Kaggle notebooks. The input fingerprint is checked. Only aggregate tables and plots are tracked; local per-text features, text excerpts, audit candidates and OOF predictions must remain in ignored output directories. See [additional linguistic experiments](linguistic-experiments.md) for positional, diversity and semantic analyses.
 
 ## Methods
 
