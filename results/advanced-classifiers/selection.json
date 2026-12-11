@@ -1,0 +1,60 @@
+[
+  {
+    "fold": 0,
+    "candidate": 12,
+    "weights": {
+      "position": 0.7200000000000001,
+      "old": 0.08999999999999998,
+      "extended": 0.08999999999999998,
+      "lda": 0.1
+    },
+    "inner_ba": 0.4148550724637681,
+    "inner_baseline2_ba": 0.38003220611916266
+  },
+  {
+    "fold": 1,
+    "candidate": 11,
+    "weights": {
+      "position": 0.8,
+      "old": 0.09999999999999998,
+      "extended": 0.09999999999999998
+    },
+    "inner_ba": 0.39351851851851843,
+    "inner_baseline2_ba": 0.33564814814814814
+  },
+  {
+    "fold": 2,
+    "candidate": 18,
+    "weights": {
+      "hierarchical": 0.7200000000000001,
+      "old": 0.08999999999999998,
+      "extended": 0.08999999999999998,
+      "lda": 0.1
+    },
+    "inner_ba": 0.3541666666666667,
+    "inner_baseline2_ba": 0.33333333333333326
+  },
+  {
+    "fold": 3,
+    "candidate": 13,
+    "weights": {
+      "hierarchical": 0.4,
+      "old": 0.3,
+      "extended": 0.3
+    },
+    "inner_ba": 0.3425925925925926,
+    "inner_baseline2_ba": 0.3402777777777778
+  },
+  {
+    "fold": 4,
+    "candidate": 12,
+    "weights": {
+      "position": 0.7200000000000001,
+      "old": 0.08999999999999998,
+      "extended": 0.08999999999999998,
+      "lda": 0.1
+    },
+    "inner_ba": 0.38435990338164255,
+    "inner_baseline2_ba": 0.34269323671497587
+  }
+]

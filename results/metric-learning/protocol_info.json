@@ -1,0 +1,9 @@
+{
+  "protocol_id": "80f87eb441971756",
+  "epochs": 35,
+  "seed": "42+fold",
+  "triplet_weight": 1,
+  "margin": 0.3,
+  "features": 149,
+  "bootstrap": "fixed OOF, prompt resampling, no multiplicity correction"
+}
