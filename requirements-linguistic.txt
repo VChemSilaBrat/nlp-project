@@ -1,0 +1,6 @@
+-r requirements-delex.txt
+
+# Additional research dependencies (parser model installed separately).
+catboost
+statsmodels
+sentence-transformers
